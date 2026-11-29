@@ -6,7 +6,7 @@ title: Personalwesen
 subtitle: Grundlagen für die kaufmännische Ausbildung
 www_cover: job-interview.svg
 date: November 2026
-version: 8680e6f
+version: 409d6d7
 
 icon: images/strichmaennchen.png
 date: November 2026
