@@ -7,27 +7,28 @@ subtitle: @(Projekt.subtitle)
 www_cover: @(Projekt.wwwCover)
 date: @(Monat[heute.month].MMMM) @(heute.year)
 version: @(GetShortGITHash "")
-icon: @(Projekt.icon)
+icon: images/@(Projekt.icon)
 date: @(Monat[heute.month].MMMM) @(heute.year)
-link: css/jho-lia.css
-logo: @(Projekt.logo)
+link: css/jhoLia.css
+logo: images/@(Projekt.logo)
 wilhelm1: https://de.wikipedia.org/wiki
 -->
 
-# @title
-
-<div style="text-align: center" >@subtitle</div>
-
-
-<div style="width: 70%; margin:auto">![](/images/@(Projekt.wwwCover))</div>
-
-<div style="text-align: center" >
-
-@author@(br)
-@email@(br)
-Git: @version@(br)@(br)
-Rechtsstand: @(Projekt.Rechtstand)
-</div>
+@include "lia-titelseite.md"
 
 @include "personalwesen.md"
 
+
+# Formelsammlung
+
+@include "//home/jho64/Dokumente/Unterricht/Allgemein/Formelsammlung/formeln-lia.md"
+
+# Glossar
+@include "//home/jho64/Dokumente/Unterricht/Allgemein/Glossar/glossar.md"
+
+# Hilfreiche Links
+@include "//home/jho64/Dokumente/Unterricht/Allgemein/HilfreicheLinks/wiwi-links.md"
+
+# Mein ceterum censeo
+
+@include "//home/jho64/Dokumente/AllAboutMe/AboutMeText/ceterum-censeo.md"

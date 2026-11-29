@@ -1,0 +1,17 @@
+@include "aufgaben.md"
+
+
+
+@include "pAnalyse.md"
+
+
+
+@include "personalbeschaffung.md"
+
+
+
+@include "arbeitsrecht.md"
+
+
+@include "lohn-gehalt.md"
+

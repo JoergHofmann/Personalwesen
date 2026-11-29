@@ -5,8 +5,8 @@ language: de
 title: Personalwesen
 subtitle: Grundlagen für die kaufmännische Ausbildung
 www_cover: job-interview.svg
-date: August 2026
-version: 736770f
+date: September 2026
+version: 8680e6f
 
 icon: strichmaenchen.svg
 logo: strichmaenchen.png
@@ -27,7 +27,7 @@ toc-title: Inhalt
 
 Jörg Hofmann<br>
 joerg.hofmann@jho-home.de<br>
-Git: 736770f
+Git: 8680e6f
 <br><br>
 Rechtsstand: 2026<br><br>
 </div>

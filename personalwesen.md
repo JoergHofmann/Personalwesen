@@ -1,28 +1,22 @@
-# Aufgaben und Ziele
+# Aufgaben und Ziele des Personalwesens
 
 @include "aufgaben.md"
 
+# Personalbeschaffung und -einsatz
 
-
-# Den Personalbestand analysieren
+## Den Personalbedarf ermitteln
 
 @include "pAnalyse.md"
+
+
+## Personalbeschaffung
+
+
+## Personaleinsatz
 
 
 # Arbeits- und Personalrecht
 
 # Lohn und Gehalt
 
-@include "lohn-gehalt.md"
-
-# Industrieminuten
-
-@include "industrie-minuten.md"
-
-
-
-
-# Mein ceterum censeo
-
-@include "//home/jho64/Dokumente/AllAboutMe/AboutMeText/ceterum-censeo.md"
 

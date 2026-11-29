@@ -17,7 +17,7 @@ Sozialversicherungsträger abzuführen. Und genau darum geht es jetzt.
 
 Kennen Sie diesen Herrn?
 
-<div style="width: 30%; margin:auto">![](../../images/Bismarck_am_Schreibtisch.png)</div>
+<div style="width: 30%; margin:auto">![](images/Bismarck_am_Schreibtisch.png)</div>
 
 Wenn sie im Geschichtsunterricht aufgepasst haben ganz bestimmt. Es ist Otto von Bismarck, der erste deutsche Reichskanzler. Dieser ist nicht
 nur als Namensgeber für eine bekannte [Fischspezialität](https://de.wikipedia.org/wiki/Bismarckhering), sondern auch als Vater der deutschen Sozielversicherungen bekannt.
@@ -58,15 +58,18 @@ So soll ein gewisser Wettbewerb unter den Krankenkassen ermöglicht werden.
 |                                     |- Erhalt, Verbesserung und wiederherstellung der Erwerbsfähigkeit                      |
 |                                     |- Renten für Hinterbliebene                                                            |
 |                                     |                                                                                       |
-|Träger:                              |Deutsche Rentenversicherung                                                            |
+|Träger:                              |[@(StammdatenWiWi.Rentenversicherung.Traeger)](https://www.deutsche-rentenversicherung.de/DRV/DE/Home)  |           |                                     |                                                                                       |                                     |                                                                                       |
+|Versicherungspflicht:                |alle gegen Entgelt beschäftigte Arbeiter, Angestellte und Auszubildende,               |
+|                                     |Selbsständige auf Antrag                                                               |
 |                                     |                                                                                       |
-|Versicherungspflicht:                |alle gegen Entgelt beschäftigte Arbeiter, Angestellte und Auszubildende                |
+|Leistungen:                          |– Altersruhegeld, Witwen-, Waisenrente                                                 |
+|                                     |– Zwischen 2012 und 2029 steigt das gesetzliche Renteneintrittsalter von 65 auf 67 Jahre.|
+|                                     |– Erwerbsminderungsrente                                                               |
+|                                     |– abschlagsfreie Rente nach 45 Beitragsjahren ab dem 63. Lebensjahr möglich            |
 |                                     |                                                                                       |
-|Leistungen:                          |Nicht viele                                                                            |
+|Beiträge:                            |@(StammdatenWiWi.Rentenversicherung.Beitrag)                                                                                  |
 |                                     |                                                                                       |
-|Beiträge:                            |18,6%                                                                                  |
-|                                     |                                                                                       |
-|Beitragsbemessungsgrenze:            |Alte Bundesländer: 7.100,00€,                                                          |
+|Beitragsbemessungsgrenze: |Alte Bundesländer: 7.100,00€,                                               |           
 |                                     |neue Bundesländer: 6.700,00€                                                           |
 |                                     |                                                                                       |
 
@@ -76,17 +79,17 @@ So soll ein gewisser Wettbewerb unter den Krankenkassen ermöglicht werden.
 
 |                         |                           |
 |------------------------:|:--------------------------|
-|Aufgabe: |         |
+|Aufgabe: |- Übrnahme der Risiken, die duch Krankheit entstehen können. |
 |         |      |
-|Träger:   |       |
+|Träger:  | @(StammdatenWiWi.Krankenversicherung.Traeger)     |
 |        |         |
-|Versicherungspflicht:  |            |
+|Versicherungspflicht:  | Arbeiter und Angestellte, wenn ihr regelmäßiges Arbeitsentgelt die Jahresarbeitsentgeltgrenze nicht übersteigt (2023: 66.600,00 €) – Auszubildende, Arbeitslose, wenn sie Leistungen von der Bundesagentur für Arbeit beziehen, Rentnerinnen und Rentner            |
 |         |
-|Leistungen:  |             |
+|Leistungen:  |– Vorsorgeuntersuchungen, Heil-und Hilfsmittel – ärztliche und zahnärztliche Beratung, Untersuchung und Behandlung – verordnungsfähige Arznei-und Verbandmittel – Krankenhausbehandlung – Krankengeld (ab der 7. Woche)             |
 |   |     |
-|Beitrag:     |         |
+|Beitrag:     | @(StammdatenWiWi.Krankenversicherung.Beitrag)        |
 |           |        |
-|Beitragsbemessungsgrenze:      |        |
+|Beitragsbemessungsgrenze:      | @(StammdatenWiWi.Krankenversicherung.BmgAlteLaender)       |
 
 
 
@@ -116,9 +119,11 @@ So soll ein gewisser Wettbewerb unter den Krankenkassen ermöglicht werden.
 
 |                         |                           |
 |------------------------:|:--------------------------|
-|Aufgabe: |         |
+|Aufgabe: |– Erreichung und Erhalt eines hohen Beschäftigungsstandes
+|         |– Hilfe bei Arbeitslosigkeit       |
 |         |      |
-|Träger:   |       |
+|Träger:  |– Bundesagentur für Arbeit|
+|         |- Arbeitsagenturen  |
 |        |         |
 |Versicherungspflicht:  |            |
 |         |
@@ -169,5 +174,3 @@ So soll ein gewisser Wettbewerb unter den Krankenkassen ermöglicht werden.
 
 
 ### Aufgaben
-
-@include "uebungen.md"

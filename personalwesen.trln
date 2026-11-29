@@ -1,0 +1,80 @@
+{
+"formats": [
+{
+"fields": [
+{
+"fieldname": "Name",
+"fieldtype": "Text"
+}
+],
+"formatname": "DEFAULT",
+"outputlines": [
+"{*Name*}"
+],
+"titleline": "{*Name*}"
+}
+],
+"nodes": [
+{
+"children": [],
+"data": {
+"Name": "Aufgaben"
+},
+"format": "DEFAULT",
+"uid": "0eda6f2ce25511f1a6748c1645c90a87"
+},
+{
+"children": [],
+"data": {
+"Name": "Personalbestand analysieren"
+},
+"format": "DEFAULT",
+"uid": "1a1742f6e25611f1a6748c1645c90a87"
+},
+{
+"children": [],
+"data": {
+"Name": "Quantitativer Personalbedarf"
+},
+"format": "DEFAULT",
+"uid": "3fae2d7ce25611f1a6748c1645c90a87"
+},
+{
+"children": [],
+"data": {
+"Name": "Qualitativer Personalbedarf"
+},
+"format": "DEFAULT",
+"uid": "579a8face25611f1a6748c1645c90a87"
+},
+{
+"children": [
+"0eda6f2ce25511f1a6748c1645c90a87",
+"f5c28d8ee25511f1a6748c1645c90a87"
+],
+"data": {
+"Name": "Personalwesen"
+},
+"format": "DEFAULT",
+"uid": "c507a400e25411f1a6748c1645c90a87"
+},
+{
+"children": [
+"1a1742f6e25611f1a6748c1645c90a87",
+"3fae2d7ce25611f1a6748c1645c90a87",
+"579a8face25611f1a6748c1645c90a87"
+],
+"data": {
+"Name": "Personalbedarf feststellen"
+},
+"format": "DEFAULT",
+"uid": "f5c28d8ee25511f1a6748c1645c90a87"
+}
+],
+"properties": {
+"tlversion": "3.1.5",
+"topnodes": [
+"c507a400e25411f1a6748c1645c90a87"
+]
+}
+}

@@ -362,7 +362,9 @@ Die Sozialversicherungen beinhalten unterschiedliche Leistungen. Welche der Sozi
 
 
 ### Aufgabe
-Welche der folgenden Steuerklassen ist für das Fallbeispiel die richtige Steuerklasse? Die Alleinerziehende Gisela Müller lebt mit Ihren beiden Kindern in einem Haushalt. Sie arbeitet als Sekretärin in Vollzeit.  
+Welche der folgenden Steuerklassen ist für das Fallbeispiel die richtige Steuerklasse?
+
+Die Alleinerziehende Gisela Müller lebt mit Ihren beiden Kindern in einem Haushalt. Sie arbeitet als Sekretärin in Vollzeit.  
 
 [[ ]] V
 [[ ]] III

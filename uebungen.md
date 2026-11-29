@@ -1,4 +1,25 @@
 ### Aufgabe 
+Führen die nachfolgenden Ereignisse zu einem Personalmehr- oder -minderbedarf?
+
+Ein Mitarbeiter im Lager erreicht Renteneintrittsalter:
+[[(Personalmehrbedarf) | Personalminderbedarf]]
+
+Eine Mitarbeiterin in der Personalabteilung geht nächsten Monat in Mutterschutz:  
+[[(Personalmehrbedarf) | Personalminderbedarf]]
+
+Die Auszubildende zur Kauffrau Büromanagement wird nach erfolgreicher Abschlussprüfung fest übernommen:  
+[[Personalmehrbedarf | (Personalminderbedarf)]]
+
+Ein Mitarbeiter in der Fertigung kündigt zum nächsten Monat:  
+[[(Personalmehrbedarf) | Personalminderbedarf]]
+
+Als Elternzeitvertretung wird eine neue Kollegin für die Buchhaltung eingestellt:  
+[[Personalmehrbedarf | (Personalminderbedarf)]]
+
+Die Assistentin der Geschäftsleitung nimmt zum 1. Oktober ein Studium auf:  
+[[(Personalmehrbedarf) | Personalminderbedarf]]
+
+
 
 Geben Sie an, welche Sozialversicherung für welche Aufgabe zuständig ist.
 

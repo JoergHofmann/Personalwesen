@@ -5,6 +5,10 @@ hugo:
     theme: "hugo-book"
     themeURL: "github.com/alex-shpak/hugo-book"
     baseURL: "https://pecunia-non-olet.com"
+revealjs:
+    theme: beige
+    progress: true
+    slideNumber: true
 title: "Personalwesen"
 subtitle: "Grundlagen für die kaufmännische Ausbildung"
 ihkBeruf: "Kaufleute für Büromanagement"
@@ -13,7 +17,5 @@ pagetitle: "Personalwesen"
 shorttitle: "Personalwesen"
 pdfCover: job-interview.png
 wwwCover: job-interview.svg
-logo: strichmaenchen.png
-icon: strichmaenchen.svg
-Rechtstand: 2026
-
+logo: strichmaennchen.png
+icon: strichmaennchen.png
