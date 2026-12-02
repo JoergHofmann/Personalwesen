@@ -5,11 +5,11 @@ language: de
 title: Personalwesen
 subtitle: Grundlagen für die kaufmännische Ausbildung
 www_cover: job-interview.svg
-date: November 2026
-version: 5b86bee
+date: Dezember 2026
+version: 24d7bfd
 
 icon: images/strichmaennchen.png
-date: November 2026
+date: Dezember 2026
 link: css/jhoLia.css
 logo: images/strichmaennchen.png
 wilhelm1: https://de.wikipedia.org/wiki

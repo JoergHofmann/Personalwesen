@@ -13,7 +13,7 @@
 		<delete includeemptydirs="true" >
 			<fileset dir = "0_TMP" includes = "**/*"/>
 			<fileset dir = "0_HTML" includes = "**/*"/>
-		    <fileset dir = "docs" includes = "**/*"/>
+		    <fileset dir = "LIA" includes = "**/*"/>
 		    <fileset dir = "0_PDF" includes = "**/*"/>
 		    <fileset dir = "0_REVEALJS" includes = "**/*"/>
 		    <fileset dir = "0_HUGO/content" includes = "**/*"/>
@@ -33,29 +33,29 @@
 	</target>
 
 	<target name="copy4lia" unless="done">
-	    <mkdir dir="docs/images" />
-	    <mkdir dir="docs/scripts" />
-	    <mkdir dir="docs/css" />
-	    <mkdir dir="docs/videos" />
-	    <copy todir="docs/images" overwrite="true">
+	    <mkdir dir="LIA/images" />
+	    <mkdir dir="LIA/scripts" />
+	    <mkdir dir="LIA/css" />
+	    <mkdir dir="LIA/videos" />
+	    <copy todir="LIA/images" overwrite="true">
 			<fileset dir="images" includes="*.png" />
 			<fileset dir="images" includes="*.svg" />
 			<fileset dir="images" includes="*.gif" />
 			<fileset dir="images" includes="*.jpg" />
 			<fileset dir="images" includes="*.pdf" />
 		</copy>
-	    <copy todir="docs/css" overwrite="true">
+	    <copy todir="LIA/css" overwrite="true">
 			<fileset dir="css" includes="*.css" />
 			<fileset dir="//home/jho64/Dokumente/Unterricht/Allgemein/CSS" includes="*.css" />
 		</copy>
-	    <copy todir="docs/scripts" overwrite="true">
+	    <copy todir="LIA/scripts" overwrite="true">
 			<fileset dir="scripts" includes="*.js" />
 		</copy>
 	</target>
 
 	<target name="copy4hugo" depends="prepare" unless="done">
-		<mkdir dir="0_${ant.project.name}.hugo/content/docs" />
-		<copy file="dummy.pdc" tofile="0_${ant.project.name}.hugo/content/docs/_index.pdc" overwrite="true" />
+		<mkdir dir="0_${ant.project.name}.hugo/content/LIA" />
+		<copy file="dummy.pdc" tofile="0_${ant.project.name}.hugo/content/LIA/_index.pdc" overwrite="true" />
 		<copy todir="0_${ant.project.name}.hugo/static/images" overwrite="true">
 			<fileset dir="images" includes="*.png" />
 			<fileset dir="images" includes="*.svg" />
@@ -111,7 +111,7 @@
 
 	<target name="test-lia" depends="prepare" unless="done">
 	    <antcall target="copy4lia" />
-	    <exec executable="ypp" dir="0_TMP" output="docs/${ant.project.name}.md" logError="true">
+	    <exec executable="ypp" dir="0_TMP" output="LIA/${ant.project.name}.md" logError="true">
 		<arg line="-l liascript.lua test-lia.md" />
 	    </exec>
 	    <property name="done" value="done" />
@@ -119,7 +119,7 @@
 
 	<target name="lia" depends="prepare" unless="done">
 	    <antcall target="copy4lia" />
-	    <exec executable="ypp" dir="0_TMP" output="docs/index.md" logError="true">
+	    <exec executable="ypp" dir="0_TMP" output="LIA/index.md" logError="true">
 		<arg line="-l liascript.lua main-lia.md" />
 	    </exec>
 	    <property name="done" value="done" />
@@ -127,11 +127,11 @@
 
 	<target name="publish-lia" depends="prepare" unless="done">
 	    <antcall target="copy4lia" />
-	    <exec executable="ypp" dir="0_TMP" output="docs/${ant.project.name}.md" logError="true">
+	    <exec executable="ypp" dir="0_TMP" output="LIA/${ant.project.name}.md" logError="true">
 		<arg line="-l liascript.lua main-lia.md" />
 	    </exec>
 	    <echo message="-T ${ant.project.name}.md -u ${ftpUser}:${ftpPw} ${ftpServer}/${ftpPfad}/${ant.project.name}.md" />
-	    <exec executable="curl" dir="docs" logError="true">
+	    <exec executable="curl" dir="LIA" logError="true">
 		<arg line="-T ${ant.project.name}.md -u ${ftpUser}:${ftpPw} ${ftpServer}/${ftpPfad}/${ant.project.name}.md" />
 	    </exec>
 	    <property name="done" value="done" />
@@ -185,20 +185,20 @@
 	    <exec executable="ypp" output="0_${ant.project.name}.hugo/content/_index.pdc" logError="true">
 		    <arg line="-l hugo.lua main-hugo.md" />
 	    </exec>
-		<mkdir dir="0_${ant.project.name}.hugo/content/docs/AufgabenUndZiele" />
-	    <exec executable="ypp" output="0_${ant.project.name}.hugo/content/docs/AufgabenUndZiele/_index.pdc" logError="true">
+		<mkdir dir="0_${ant.project.name}.hugo/content/LIA/AufgabenUndZiele" />
+	    <exec executable="ypp" output="0_${ant.project.name}.hugo/content/LIA/AufgabenUndZiele/_index.pdc" logError="true">
 		    <arg line="-l hugo.lua AufgabenUndZiele.md" />
 	    </exec>
-		<mkdir dir="0_${ant.project.name}.hugo/content/docs/PersonalbestandAnalysieren" />
-	    <exec executable="ypp" output="0_${ant.project.name}.hugo/content/docs/PersonalbestandAnalysieren/_index.pdc" logError="true">
+		<mkdir dir="0_${ant.project.name}.hugo/content/LIA/PersonalbestandAnalysieren" />
+	    <exec executable="ypp" output="0_${ant.project.name}.hugo/content/LIA/PersonalbestandAnalysieren/_index.pdc" logError="true">
 		    <arg line="-l hugo.lua PersonalbestandAnalysieren.md" />
 	    </exec>
-		<mkdir dir="0_${ant.project.name}.hugo/content/docs/ArbeitsPersonalrecht" />
-	    <exec executable="ypp" output="0_${ant.project.name}.hugo/content/docs/ArbeitsPersonalrecht/_index.pdc" logError="true">
+		<mkdir dir="0_${ant.project.name}.hugo/content/LIA/ArbeitsPersonalrecht" />
+	    <exec executable="ypp" output="0_${ant.project.name}.hugo/content/LIA/ArbeitsPersonalrecht/_index.pdc" logError="true">
 		    <arg line="-l hugo.lua ArbeitsPersonalrecht.md" />
 	    </exec>
-		<mkdir dir="0_${ant.project.name}.hugo/content/docs/LohnGehalt" />
-	    <exec executable="ypp" output="0_${ant.project.name}.hugo/content/docs/LohnGehalt/_index.pdc" logError="true">
+		<mkdir dir="0_${ant.project.name}.hugo/content/LIA/LohnGehalt" />
+	    <exec executable="ypp" output="0_${ant.project.name}.hugo/content/LIA/LohnGehalt/_index.pdc" logError="true">
 		    <arg line="-l hugo.lua LohnGehalt.md" />
 	    </exec>
 	    <!-- <apply executable="ypp" dir="0_TMP" dest="0_TMP" logError="true">
