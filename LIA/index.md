@@ -6,7 +6,7 @@ title: Personalwesen
 subtitle: Grundlagen für die kaufmännische Ausbildung
 www_cover: job-interview.svg
 date: Dezember 2026
-version: a64b5a7
+version: 8f3ccfa
 
 icon: images/strichmaennchen.png
 date: Dezember 2026
@@ -216,8 +216,12 @@ Die Arbeitnehmerbeiträge der Pflegeversicherung richten sich nach dem Lebensalt
 Geben Sie an, welche Sozialversicherung für welche Aufgabe zuständig ist.
 
 Renten für Hinterbliebene.
-
-[[ Krankenversicherung | Pflegeversicherung |(Rentenversicherung) | Arbeitslosenversicherung | Unfallversicherung ]]
+[[Krankenversicherung
+|Pflegeversicherung
+|(Rentenversicherung)
+|Arbeitslosenversicherung
+|Unfallversicherung
+]]
 
 Übernahme der Risiken, die durch Krankheiten entstehen.
 [[(Krankenversicherung)
