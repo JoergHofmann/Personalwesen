@@ -1,4 +1,4 @@
-## Personalstatistik
+### Personalstatistik
 
 Sinnvollerweise beginnt jeder Beschaffungsvorgang mit einer Analyse des aktuellen Bestandes (oder sollte es wenigstens).
 m Personalwesen geschieht dies im Rahmen der **Personalstatistik**. Hier werden alle relevanten Daten gesammelt und aufbereitet.
@@ -30,8 +30,24 @@ $$
 \end{align*}
 $$
 
+### Gesamtwirtschaftliche Faktoren
 
-- Personalbeschaffung
+* saisonale Faktoren
+
+* konjunkturelle, wirtschaftliche Faktoren
+
+
+### Quantitativer Personalbedarf
+
+#### Kennzahlenmethode
+
+#### Stellenplanmethode
+
+
+### Qualitativer Personalbedarf
+
+
+
 - Personalbedarf
 - Einstellungsverfahren
 - Personalentwicklung
@@ -41,22 +57,8 @@ $$
 - Humanisierung, Work-Life-Balance
 
 
-## Gesamtwirtschaftliche Faktoren
 
-* saisonale Faktoren
-
-* konjunkturelle, wirtschaftliche Faktoren
-
-
-## Den quantitativen und qualitativen Personalbedarf bestimmen
-
-### Quantitativer Personalbedarf
-
-#### Kennzahlenmethode
-
-#### Stellenplanmethode
-
-#### Übungen
+### Übungen
 
 
 <section>
@@ -81,6 +83,3 @@ Als Elternzeitvertretung wird eine neue Kollegin für die Buchhaltung eingestell
 Die Assistentin der Geschäftsleitung nimmt zum 1. Oktober ein Studium auf:  
 [[(Personalmehrbedarf) | Personalminderbedarf]]
 </section>
-
-
-### Qualitativer Personalbedarf

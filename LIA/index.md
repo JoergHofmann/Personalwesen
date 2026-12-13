@@ -6,7 +6,7 @@ title: Personalwesen
 subtitle: Grundlagen für die kaufmännische Ausbildung
 www_cover: job-interview.svg
 date: Dezember 2026
-version: 24d7bfd
+version: a64b5a7
 
 icon: images/strichmaennchen.png
 date: Dezember 2026
@@ -28,7 +28,7 @@ Rechtsstand: 2026
 </div>
 
 
-# Aufgaben und Ziele des Personalwesens
+## Aufgaben und Ziele des Personalwesens
 
 ## Was ist eigentlich das Personalwesen?
 
@@ -62,11 +62,9 @@ zur Verfügung zu stellen.
 
 
 
-# Personalbeschaffung und -einsatz
+## Personalbeschaffung
 
-## Den Personalbedarf ermitteln
-
-## Personalstatistik
+### Personalstatistik
 
 Sinnvollerweise beginnt jeder Beschaffungsvorgang mit einer Analyse des aktuellen Bestandes (oder sollte es wenigstens).
 m Personalwesen geschieht dies im Rahmen der **Personalstatistik**. Hier werden alle relevanten Daten gesammelt und aufbereitet.
@@ -98,8 +96,24 @@ $$
 \end{align*}
 $$
 
+### Gesamtwirtschaftliche Faktoren
 
-- Personalbeschaffung
+* saisonale Faktoren
+
+* konjunkturelle, wirtschaftliche Faktoren
+
+
+### Quantitativer Personalbedarf
+
+#### Kennzahlenmethode
+
+#### Stellenplanmethode
+
+
+### Qualitativer Personalbedarf
+
+
+
 - Personalbedarf
 - Einstellungsverfahren
 - Personalentwicklung
@@ -109,22 +123,8 @@ $$
 - Humanisierung, Work-Life-Balance
 
 
-## Gesamtwirtschaftliche Faktoren
 
-* saisonale Faktoren
-
-* konjunkturelle, wirtschaftliche Faktoren
-
-
-## Den quantitativen und qualitativen Personalbedarf bestimmen
-
-### Quantitativer Personalbedarf
-
-#### Kennzahlenmethode
-
-#### Stellenplanmethode
-
-#### Übungen
+### Übungen
 
 
 <section>
@@ -151,27 +151,558 @@ Die Assistentin der Geschäftsleitung nimmt zum 1. Oktober ein Studium auf:
 </section>
 
 
-### Qualitativer Personalbedarf
 
-
-
-## Personalbeschaffung
 
 
 ## Personaleinsatz
 
 
-# Arbeits- und Personalrecht
+## Arbeits- und Personalrecht
 
-# Lohn und Gehalt
+## Lohn und Gehalt
+
+### Zum Einstieg: Das Zwiebelpapier
+Es könnte so schön sein, wenn wir jeden Monat den Betrag ausgezahlt bekämen,
+der auch im Arbeitsvertrag genannt ist. Stattdessen bekomen wir jeden Monat eine
+Aufstellung dessen, was uns alles abgezogen wurde und wie beim Zwiebelschneiden
+kommen uns dann die Tränen.
+
+Es sind zwei Gruppen von Abzügen, die Beiträge zu den Sozialversicherungen
+und die steuerlichen Abzüge. Als Arbeitgeber sind wir verpflichtet, die
+Abzüge einzubehalten und an die zuständigen Stellen, Finanzämter und
+Sozialversicherungsträger abzuführen. Und genau darum geht es jetzt.
+
+
+
+### Die Sozialversicherungen
+
+In Deutschland gibt es vier Zweige der Sozialversicherung:
+
+* Krankenversicherung, seit 1883
+* Unfallversicherung, seit 1884
+* Rentenversicherung, seit 1889
+* Arbeitslosenversicherung, seit 1927
+* Pflegeversicherung, seit 1995
+
+Die wohl wichtigste Änderung war die [Rentenreform von 1957](https://de.wikipedia.org/wiki/Rentenreform_1957),
+als die Finanzierung vom Kapitaldeckungs- auf das Umlageverfahren umgestellt und die Rentenhöhe an die 
+Bruttolöhne gekoppelt wurde. Seitdem werden die Renten und die übrigen Sozialversicherungen nicht mehr durch
+ansparen, sondern durch die Beiträge der Versicherten finanziert. Man spricht daher auch vom Generationenvertrag.
+
+Die Beiträge zur Unfallversicherung zahlen die Arbeitgeber alleine, die übrigen Beiträge werden zwischen Arbeitgebern
+und Arbeitnehmern aufgeteilt. Die derzeitigen (2026) sind
+
+|Versicherung | Beitrag | AG | AN |
+|-------------|:-------:|:--:|:--:|
+| Krankenversicherung | 14,6% | 7,3% | 7,3% |
+| Rentenversicherung | 18,6% | 9,3% | 9,3% |
+| Pflegeversicherung | 3,6% | 1,8% | 2,4%, 1,8%, 1,55%, 1,3%, 1,05%, 0,80% |
+
+Die Arbeitnehmerbeiträge der Pflegeversicherung richten sich nach dem Lebensalter und der Kinderzahl:
+
+* Kinderlos ab 23 Jahren: 4,20 % (3,60 % Basis + 0,60 % Zuschlag; AN-Anteil 2,40 %, AG-Anteil 1,80 %)
+* Kinderlos unter 23 Jahren / vor dem 01.01.1940 geboren: 3,60 % (kein Zuschlag)
+* 1 Kind (lebenslang): 3,60 % (AN-Anteil 1,80 %, AG-Anteil 1,80 %)
+* 2 Kinder unter 25 Jahren: 3,35 % (-0,25 % Abschlag; AN-Anteil 1,55 %)
+* 3 Kinder unter 25 Jahren: 3,10 % (-0,50 % Abschlag; AN-Anteil 1,30 %)
+* 4 Kinder unter 25 Jahren: 2,85 % (-0,75 % Abschlag; AN-Anteil 1,05 %)
+* 5 und mehr Kinder unter 25 Jahren: 2,60 % (-1,00 % Abschlag; AN-Anteil 0,80 %) 
+
+
+
+### Aufgaben 
+
+<section>
+Geben Sie an, welche Sozialversicherung für welche Aufgabe zuständig ist.
+
+Renten für Hinterbliebene.
+
+[[ Krankenversicherung | Pflegeversicherung |(Rentenversicherung) | Arbeitslosenversicherung | Unfallversicherung ]]
+
+Übernahme der Risiken, die durch Krankheiten entstehen.
+[[(Krankenversicherung)
+|Pflegeversicherung
+|Rentenversicherung
+|Arbeitslosenversicherung
+|Unfallversicherung
+]]
+
+Absicherung des Risikos der Pflegebedürftigkeit.
+[[Krankenversicherung
+|(Pflegeversicherung)
+|Rentenversicherung
+|Arbeitslosenversicherung
+|Unfallversicherung
+]]
+
+Erreichen und erhalten eines hohen Beschäftigungsstandes.
+[[Krankenversicherung
+|Pflegeversicherung
+|Rentenversicherung
+|(Arbeitslosenversicherung)
+|Unfallversicherung
+]]
+
+Erlass von Unfallverhütungsvorschriften.
+[[Krankenversicherung
+|Pflegeversicherung
+|Rentenversicherung
+|Arbeitslosenversicherung
+|(Unfallversicherung)
+]]
+
+
+### Aufgabe
+Welche Versicherung erbringt welche Leistung?
+
+
+Berufsberatung und Arbeitsvermittlung
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[x]] Arbeitslosenversicherung
+[[x]] Unfallversicherung
+
+
+Medizinische Rehabilitationsmaßnahmen, wenn diese notwendig sind, um die Erwerbsfähigkeit zu erhalten oder Pflegebedürftigkeit abzuwenden
+
+[[x]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[x]] Unfallversicherung
+
+
+Ambulante ärztliche, zahnärztliche und psychotherapeutische Versorgung
+
+[[x]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[x]] Unfallversicherung
+
+Krankengeld
+
+[[x]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
+
+Vorsorgeuntersuchungenning, Heil- und Hilfsmittel
+
+[[x]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbieitslosenversicherung
+[[ ]] Unfallversicherung
+
+Vollstationäre Behandlung in allgemeinen Krankenhäusern (inklusive ärztlicher Betreuung, Pflege und Unterbringung)
+
+[[x]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[]] Arbeitslosenversicherung
+[[x]] Unfallversicherung
+
+
+Verschreibungspflichtige Medikamente (abzüglich gesetzlicher Zuzahlung).
+
+[[x]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
+
+Altersrenten
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[x]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
+Erwerbsminderungsrenten (bei gesundheitlichen Problemen)
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[x]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
+Hinterbliebenenrenten
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[x]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[x]] Unfallversicherung
+
+
+Häusliche und stationäre Pflege
+
+[[ ]] Krankenversicherung
+[[x]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
+Pflegegeld und Sachleistungen
+
+[[ ]] Krankenversicherung
+[[x]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
+
+Kurzarbeitergeld
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[x]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
+Arbeitslosengeld
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[x]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
+Bürgergeld
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[x]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
+Berufsberatung und Arbeitsvermittlung
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[x]] Arbeitslosenversicherung
+[[x]] Unfallversicherung
+
+Weiterbildung und Umschulung
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[x]] Arbeitslosenversicherung
+[[x]] Unfallversicherung
+
+
+Heilbehandlung und Reha
+
+[[x]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[x]] Unfallversicherung
+
+Übergangsgeld
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[x]] Unfallversicherung
+
+Verletztenrente
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[x]] Unfallversicherung
+
+Hinterbliebenenrente
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[x]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[x]] Unfallversicherung
+
+
+Berufsberatung und Arbeitsvermittlung
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[x]] Arbeitslosenversicherung
+[[x]] Unfallversicherung
+
+
+
+### Aufgabe
+
+Was ist die Jahresarbeitsentgeltgrenze?
+
+[[ ]] Die gesetzliche Höchstgrenze für Löhne und Gehälter.
+[[x]] Die Einkommenshöchstgrenze der Krankenversicherungspflicht. 
+[[ ]] Die Einkommenshöchstgrenze der Rentenversicherungspflicht. 
+[[ ]] Die Einkommenshöchstgrenze der Kranken- **und** Rentenversicherungspflicht.
+
+
+
+### Aufgabe
+
+Was ist die Beitragsbemessungsgrenze?
+
+[[ ]] Die gesetzliche Höchstgrenze für Löhne und Gehälter.
+[[ ]] Die Einkommenshöchstgrenze der Krankenversicherungspflicht. 
+[[ ]] Die Einkommenshöchstgrenze der Rentenversicherungspflicht.
+[[x]] Der Teil des Einkommens, der zur Bemessung des Beitrags der Kranken- und Pflegeversicherung herangezogen wird.
+[[ ]] Die Einkommenshöchstgrenze der Kranken- **und** Rentenversicherungspflicht.
+
+
+### Aufgabe
+Grundsätzlich bringen Arbeitnehmer und Arbeitgeber die Beiträge für die gesetzlichen Sozialversicherungen auf. Welche Aussage zum Sozialversicherungsbrutto ist korrekt?  
+
+[[ ]] Das Sozialversicherungsbrutto ist in jeder Höhe zu verbeitragen.
+[[x]] Das Sozialversicherungsbrutto ist durch Beitragsbemessungsgrenzen gedeckelt. Nur Entgelte bis zu diesen Beitragbemessungsgrenzen sind zu verbeitragen. Darüber hinaus erzielte Entgelte bleiben unberücksichtigt.
+[[ ]] Für freiwillig in einer gesetzlichen Krankenversicherung versicherte Arbeitnehmer finden Beitragsbemessungsgrenzen keine Anwendung. Hier wird das insgesamte Sozialversicherungsbrutto verbeitragt.
+[[ ]] Die Beitragsbemessungsgrenzen sind bundesweit einheitlich.
+[[ ]] Die Beitragsbemessungsgrenzen sind in der Renten- und Arbeitslosenversicherung bundesweit einheitlich. In der Kranken- und Pflegeversicherung gelten in den neuen und alten Bundesländern unterschiedliche Werte.
+
+
+
+### Aufgabe
+Wer hat den Beitrag zur Unfallversicherung zu tragen?  
+Frage 4 Antwort
+
+[[x]] Arbeitgeber
+[[ ]] Arbeitgeber und Arbeitnehmer je zur Hälfte (Halbteilungsgrundsatz)
+[[ ]] Arbeitnehmer
+[[ ]] Beiträge zur gesetzlichen Unfallversicherung sind in den Beiträgen zur Krankenversicherung 
+[[ ]] Arbeitgeber zu 80% und Arbeitnehmer zu 20%
+
+
+
+### Aufgabe
+Welche der nachfolgenden Positionen sind nicht Bestandteil der ELStAM? 
+
+[[ ]] Berechnungsfaktor
+[[x]] Berufsbezeichnung
+[[ ]] Hinzurechnungsbetrag
+[[ ]] Kinderfreibeträge
+[[ ]] Steuerklasse
+
+
+
+### Aufgabe
+Welcher Termin ist für die Fälligkeit der Sozialversicherungsbeiträge zutreffend?
+
+[[ ]] Die Sozialversicherungsbeiträge sind zum Monatsletzten fällig.
+[[ ]] Die Sozialversicherungsbeiträge müssen bis zum 5. Bankarbeitstag des Folgemonats an die Krankenkassen überwiesen werden.
+[[ ]] Die Beiträge zu den Sozialversicherungen (AN + AG) werden am fünftletzten Bankarbeitstag vereinnahmt.
+[[ ]] Die Sozialversicherungsbeiträge müssen bis zum 10. des Folgemonats an die Krankenkassen überwiesen werden.
+[[x]] Die Beiträge zu den Sozialversicherungen (AN + AG) werden am drittletzten Bankarbeitstag des Abrechnungsmonats vereinnahmt.
+
+
+
+### Aufgabe
+Welcher Termin ist für die Fälligkeit der Steuerabzugsbeträge zutreffend? 
+
+[[x]] Die einbehaltenen Steuerabzugsbeträge müssen bis zum 10. des Folgemonats an das Finanzamt überwiesen werden.
+[[ ]] Die einbehaltenen Steuerabzugsbeträge müssen bis zum 10. Bankarbeitstag des Folgemonats an das Finanzamt überwiesen werden.
+[[ ]] Die einbehaltenen Steuerabzugsbeträge müssen bis zum 15. des Folgemonats an das Finanzamt überwiesen werden.
+[[ ]] Die einbehaltenen Steuerabzugsbeträge sind zum Monatsletzten fällig.
+[[ ]] Die einbehaltenen Steuerabzugsbeträge müssen bis zum 5. Bankarbeitstag des Folgemonats an das Finanzamt überwiesen werden.
 
 
 
 
+### Aufgabe
+Für geringfügig entlohnte Arbeitnehmer ist die Aufbringung der Sozialversicherungsbeiträge abweichend vom Halbteilunggrundsatz geregelt. Welche Aussage hierzu ist korrekt?  
 
-# Formelsammlung
+[[ ]] Die zuständigen Sozialversicherungsträger für die geringfügig entlohnten Arbeitnehmer, können wie bei allen anderen Abrechnungsgruppen, frei gewählt werden.
+[[ ]] Geringfügig entlohnte Arbeitnehmer sind wie die kurzfristig Beschäftigten sozialversicherungsfrei.
+[[ ]] Da es sich um eine geringfügig entlohnte Beschäftigung handelt müssen Arbeitgeber und Arbeitnehmer insgesamt nur die Hälfte der regulären Beitragssätze aufbringen.
+[[x]] Der Arbeitgeber bringt alleine pauschale Beiträge in der Kranken- ( 13 %) und Rentenversicherung (15 %) auf. Der Arbeitnehmer entscheidet über einen Antrag auf Befreiung von der Rentenversicherungspflicht, ob er hier 3,6 % Beiträge abführt.
+[[ ]] Der Arbeitgeber führt Beiträge in der Kranken- und Pflegeversicherung, sowie der Arbeitslosenversicherung ab.
 
-## Personalwesen
+
+
+### Aufgabe
+Für die Lohnabrechnung ist der Arbeitgeber verpflichtet die gesetzlichen Abgaben (Steuern und Sozialversicherungsbeiträge) und den Auszahlungsbetrag für den Arbeitnehmer zu ermitteln. Welche Aussagen hierzu sind richtig?  
+
+[[x ]] Entsprechend müssen in einer Lohnabrechnung das Gesamt-Brutto, der Nettoverdienst und der Auszahlungsbetrag ermittelt und ausgewiesen sein
+[[ ]] Entsprechend müssen in einer Lohnabrechnung das Gesamt-Brutto, der Nettoverdienst, der Auszahlungsbetrag und oder Arbeitgeberanteil an den Sozialversicherungsbeiträgen ermittelt und ausgewiesen sein.
+[[ ]] Pauschaliert versteuerte Lohnarten müssen nur aufgeführt werden, wenn die pauschale Lohnsteuer auf den Arbeitnehmer abgewälzt wird.
+[[ ]] Bei der Ermittlung des Gesamt-Brutto müssen steuerfreie abgerechnete Lohnarten nicht aufgelistet werden, da hier weder Steuerabgaben noch Sozialversicherungsbeiträge anfallen.
+[[ ]] Bei der Ermittlung des Gesamt-Brutto müssen nicht alle abgerechneten Lohnarten aufgelistet werden, da die meisten Sachbezüge und geldwerte Vorteile pauschaliert versteuert durch den Arbeitgeber abgerechnet werden.
+
+
+
+
+### Aufgabe
+Die Sozialversicherungen beinhalten unterschiedliche Leistungen. Welche der Sozialversicherungen ist für die genannte Leistungen zuständig? Ärztliche und zahnärztliche Bratung und Behandlung.  
+
+[[x]] Krankenversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+[[ ]] Pflegeversicherung
+
+
+
+
+### Aufgabe
+Die Sozialversicherungen beinhalten unterschiedliche Leistungen. Welche der Sozialversicherungen ist für die genannte Leistungen zuständig? Förderung der Arbeitsaufnahme und beruflichen Rehabilitation.  
+
+[[ ]] Pflegeversicherung
+[[x]] Arbeitslosenversicherung
+[[ ]] Krankenversicherung
+[[ ]] Rentenversicherung
+[[ ]] Unfallversicherung
+
+
+
+
+### Aufgabe
+Welche der folgenden Steuerklassen ist für das Fallbeispiel die richtige Steuerklasse?
+
+Die Alleinerziehende Gisela Müller lebt mit Ihren beiden Kindern in einem Haushalt. Sie arbeitet als Sekretärin in Vollzeit.  
+
+[[ ]] V
+[[ ]] III
+[[ ]] IV
+[[x]] II
+[[ ]] I
+
+
+
+
+### Aufgabe
+Welche der folgenden Steuerklassen ist für das Fallbeispiel die richtige Steuerklasse? Der verheiratete Fredo Clausewitz arbeitet als Buchhalter und verdient 3.800,00 €. Seine Ehefrau geht einer geringfügigen Beschäftigung nach.
+
+[[ ]] I
+[[ ]] IV
+[[ ]] II
+[[x]] III
+[[ ]] VI
+
+
+
+
+### Aufgabe
+Welche der folgenden Steuerklassen ist für das Fallbeispiel die richtige Steuerklasse? Das Ärzteehepaar Weiß führt eine gemeinsame Praxis. Beide zahlen sich ein Gehalt von jeweils 4.800,00 € aus.  
+
+[[ ]] V
+[[ ]] III
+[[ ]] I
+[[ ]] II
+[[x]] IV
+
+
+
+### Aufgabe
+Arbeitnehmer werden in Deutschland entsprechend ihrer persönlichen Verhältnisse unterschiedlich besteuert. Ordnen Sie den nachfolgenden Arbeitnehmer der richtigen Steuerklasse zu. Herr Müller übt neben seiner Hauptbeschäftigung in Teilzeit und einem Verdienst von 1.400,00 € monatlich eine weitere Tätigkeit mit einem Verdienst von 650,00 € monatlich aus. Wie wird die Nebentätigkeit besteuert?  
+
+[[ ]] III oder IV
+[[x]] VI
+[[ ]] I
+[[ ]] IV
+[[ ]] II
+
+
+
+
+### Aufgabe
+Wer ist der Träger für die Arbeitslosenversicherung?   
+
+[[ ]] Deutsche Rentenversicherung
+[[ ]] Pflegekassen der Krankenversicherungsträger
+[[ ]] Ersatzkassen
+[[ ]] Berufsgenossenschaft
+[[x]] Bundesagentur für Arbeit
+
+
+
+
+### Aufgabe
+Wer ist der Träger für die gesetzliche Unfallversicherung?   
+
+[[ ]] Gesetzliche Krankenkassen
+[[ ]] Bundesagentur für Arbeit
+[[x]] Berufsgenossenschaft
+[[ ]] Pflegekassen der Krankenversicherungsträger
+[[ ]] Deutsche Rentenversicherung
+
+
+
+
+### Aufgabe 
+Die Sozialversicherungen beinhalten unterschiedliche Leistungen. Welche der Sozialversicherungen ist für die genannte Leistungen zuständig? Heilbehandlungen nach einem Arbeitsunfall.  
+
+[[ ]]  Pflegeversicherung
+[[ ]]  Rentenversicherung
+[[ ]]  Unfallversicherung
+[[x]]  Krankenversicherung
+[[ ]]  Arbeitslosenversicherung
+
+</section>
+
+<section>
+Erklären Sie a) Zeitlohn, b) Leistungslohn, c) Prämienlohn.
+
+Ein Akkordarbeiter stellt in 158 Stunden 2 400 Stück eines Werkstücks im Akkord her. Er erhält auf den Mindestlohn von 16,00 € einen Akkordzuschlag von 25 %. Die Normalleistung beträgt 12 Stück je Stunde. Ermitteln Sie a) den Akkordrichtsatz, b) den Stückakkordsatz, c) den Grundlohn als Stückakkord, d) den Zeitakkordsatz (die Vorgabezeit), e) den Minutenfaktor, f) den Grundlohn als Zeitakkord.
+
+Eine Reisende erhält zu einem Fixum von 1.800,00 € je Monat eine Umsatzprovision von 1,5 %. Ihr Umsatz betrug im abgelaufenen Monat 240.000,00 €. Errechnen Sie ihr Bruttogehalt.
+
+Der Lagerarbeiter Anton Bernhofer arbeitet im Monat April insgesamt 165 Stunden. Von dieser Gesamtzeit werden ihm 115 Stunden nach dem Zeitlohnverfahren und die restlichen Stunden nach dem Akkordlohnverfahren vergütet. Der Normallohnsatz beträgt 15,00 €; für Akkordarbeit wird ein Akkordzuschlag von 25 % gezahlt. Herr Bernhofer lieferte nach Akkordzettel folgende Mengen ab:
+
+|Auftrag | Abgelieferte Menge | Vorgabezeit/Stück |
+|:------:|--------------------|-------------------|
+| A | 400 | 5 |
+| B | 175 | 6 |
+| C | 50 | 12 |
+
+Berechnen Sie den Bruttolohn für Herrn Bernhofer.
+
+
+Der Lagerarbeiter Otto Eberl arbeitete im Abrechnungsmonat 165 Stunden im Akkordlohnsystem. Er lieferte in dieser Zeit 6 600 Einheiten ab. Die Normalleistung einer Lagerarbeiterin bzw. eines Lagerarbeiters bei der Durchführung dieser Tätigkeit beträgt 30 Einheiten in einer Stunde. Der Stundenlohn beträgt 15,00 €. Außerdem soll für die Akkordarbeit ein Akkordzuschlag von 25 % berücksichtigt werden.
+Berechnen Sie a) den Minutenfaktor, b) den Stückgeldakkord, c) den Akkordlohn mithilfe des Stückgeldakkords und d) den Akkordlohn mithilfe des Stückzeitakkords.
+
+
+
+Ermitteln Sie für eine Arbeiterin den Bruttowochenlohn unter Berücksichtigung folgender Bedingungen: 37-Stunden-Woche, 16,40 € Stundenlohn, geleistete Arbeitszeit lt. Stempeluhr 43 Stunden, Überstundenzuschlag 25 %.
+
+
+
+Der Lagerarbeiter Karl Madden arbeitet im Monat Juni insgesamt 168 Stunden. Von dieser Gesamtzeit werden ihm 120 Stunden nach dem Zeitlohnverfahren und die restlichen Stunden nach dem Akkordlohnverfahren vergütet. Der Lohnsatz beträgt 15,10 €; für Akkordarbeit wird ein Akkordzuschlag von 25 % gezahlt. Herr Madden lieferte folgende Menge ab:
+
+
+|Auftrag | Abgelieferte Menge | Vorgabezeit/Stück |
+|:------:|--------------------|-------------------|
+| A | 300 | 6 |
+| B | 65 | 9 |
+| C | 65 | 15 |
+
+Berechnen Sie den Bruttolohn für Herrn Madden.
+
+
+
+Die Lagerarbeiterin Leonie Weibel arbeitete im Abrechnungsmonat 175 Stunden effektiv im Akkordlohnsystem. Sie lieferte in dieser Zeit 31 500 Einheiten ab. Die Normalleistung einer Lagerarbeiterin bzw. eines Lagerarbeiters bei der Durchführung dieser Tätigkeit beträgt 150 Einheiten in einer Stunde. Der Stundenlohn beträgt 15,60 €. Außerdem soll für die Akkordarbeit ein Akkordzuschlag von 25 % berücksichtigt werden.
+Berechnen Sie a) den Minutenfaktor, b) den Stückgeldakkord, c) den Akkordlohn mithilfe des Stückgeldakkords, d) den Akkordlohn mithilfe des Stückzeitakkords, e) den durchschnittlichen Akkordverdienst, f) den von Leonie Weibel erreichten Leistungsgrad.
+</section>
+
+
+
+
+## Formelsammlung
+
+### Personalwesen
 
 <section>
 $$
@@ -196,7 +727,7 @@ $$
 
 
 
-## Wirtschaftlichkeit und Rentabilitäten
+### Wirtschaftlichkeit und Rentabilitäten
 
 <section>
 $$
@@ -209,38 +740,39 @@ $$
 </section>
 
 
-## Lagerkennzahlen 
+### Lagerkennzahlen 
 
 
 
-# Glossar
-## Datenschutz-Grundverordnung (DSGVO)
+## Glossar
+<section>
+### Datenschutz-Grundverordnung (DSGVO)
 
-### Gegenstand und Ziele
+#### Gegenstand und Ziele
 
 * Schutz der natürlichen Personen vor Missbrauch der personenbezogenen Daten
 * Ganz oder teilweise automatisierte Verarbeitung personenbezogener Daten
 
-## Industrieminuten
+### Industrieminuten
 
 In der Industrie wird die Zeit oft in Dezimalzahlen angegeben,
 also nicht 08h 45Min, sondern 8,75h. So soll vorallem die Datenverarbeitung 
 vereinfacht werden. Es gilt
 
-$$1\text{Std} = 1,00\text{h} = 100\text{Industrieminuten (Imin)}$$
+$$1\text{Std} = 1,00\text{h} = 100\text{ Industrieminuten (I min)}$$
 
-## Betrieb
+### Betrieb
 
-### Der Betrieb - Das unheimliche Wesen aus einer fremden Welt?
+#### Der Betrieb - Das unheimliche Wesen aus einer fremden Welt?
 Hoffentlich nicht. Aber was ist nun ein Betrieb? Ein Betrieb ist eine Organisation, mit dem
-Ziel, Güter oder Dienstleistungen zu produzieren. Produktion heißt, die dauerhafte Verbindung
-von Produktionsfaktoren.
+Ziel, Güter oder Dienstleistungen zu produzieren. Produktion heißt, die dauerhafte Verbindung von Produktionsfaktoren.
 
 
+</section>
 
 
-# Hilfreiche Links
-## Gesetze
+## Hilfreiche Links
+### Gesetze
 
 [Grundgesetz für die Bundesrepublik Deutschland](https://www.gesetze-im-internet.de/gg/BJNR000010949.html)
 
@@ -256,8 +788,12 @@ von Produktionsfaktoren.
 
 [Arbeitsschutzgesetz (ArbSchG)](https://www.gesetze-im-internet.de/arbschg/index.html)
 
+[Arbeitsstättenverordnung](https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html)
 
-# Mein ceterum censeo
+[DSGVO](https://dsgvo-gesetz.de/)
+
+
+## Mein ceterum censeo
 
 > Ceterum censeo Carthaginem esse delendam.
 

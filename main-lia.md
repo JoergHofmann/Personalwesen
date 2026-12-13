@@ -19,16 +19,16 @@ wilhelm1: https://de.wikipedia.org/wiki
 @include "personalwesen.md"
 
 
-# Formelsammlung
+## Formelsammlung
 
 @include "//home/jho64/Dokumente/Unterricht/Allgemein/Formelsammlung/formeln-lia.md"
 
-# Glossar
+## Glossar
 @include "//home/jho64/Dokumente/Unterricht/Allgemein/Glossar/glossar.md"
 
-# Hilfreiche Links
+## Hilfreiche Links
 @include "//home/jho64/Dokumente/Unterricht/Allgemein/HilfreicheLinks/wiwi-links.md"
 
-# Mein ceterum censeo
+## Mein ceterum censeo
 
 @include "//home/jho64/Dokumente/AllAboutMe/AboutMeText/ceterum-censeo.md"

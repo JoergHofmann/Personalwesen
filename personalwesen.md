@@ -1,22 +1,21 @@
-# Aufgaben und Ziele des Personalwesens
+## Aufgaben und Ziele des Personalwesens
 
 @include "aufgaben.md"
 
-# Personalbeschaffung und -einsatz
-
-## Den Personalbedarf ermitteln
+## Personalbeschaffung
 
 @include "pAnalyse.md"
 
 
-## Personalbeschaffung
 
 
 ## Personaleinsatz
 
 
-# Arbeits- und Personalrecht
+## Arbeits- und Personalrecht
 
-# Lohn und Gehalt
+## Lohn und Gehalt
 
+@include "lohn-gehalt.md"
 
+@include "uebungen-lohn-gehalt.md"

@@ -1,6 +1,6 @@
-<section>
-### Aufgabe 
+### Aufgaben 
 
+<section>
 Geben Sie an, welche Sozialversicherung für welche Aufgabe zuständig ist.
 
 Renten für Hinterbliebene.
@@ -443,4 +443,48 @@ Die Sozialversicherungen beinhalten unterschiedliche Leistungen. Welche der Sozi
 [[x]]  Krankenversicherung
 [[ ]]  Arbeitslosenversicherung
 
+</section>
+
+<section>
+Erklären Sie a) Zeitlohn, b) Leistungslohn, c) Prämienlohn.
+
+Ein Akkordarbeiter stellt in 158 Stunden 2 400 Stück eines Werkstücks im Akkord her. Er erhält auf den Mindestlohn von 16,00 € einen Akkordzuschlag von 25 %. Die Normalleistung beträgt 12 Stück je Stunde. Ermitteln Sie a) den Akkordrichtsatz, b) den Stückakkordsatz, c) den Grundlohn als Stückakkord, d) den Zeitakkordsatz (die Vorgabezeit), e) den Minutenfaktor, f) den Grundlohn als Zeitakkord.
+
+Eine Reisende erhält zu einem Fixum von 1.800,00 € je Monat eine Umsatzprovision von 1,5 %. Ihr Umsatz betrug im abgelaufenen Monat 240.000,00 €. Errechnen Sie ihr Bruttogehalt.
+
+Der Lagerarbeiter Anton Bernhofer arbeitet im Monat April insgesamt 165 Stunden. Von dieser Gesamtzeit werden ihm 115 Stunden nach dem Zeitlohnverfahren und die restlichen Stunden nach dem Akkordlohnverfahren vergütet. Der Normallohnsatz beträgt 15,00 €; für Akkordarbeit wird ein Akkordzuschlag von 25 % gezahlt. Herr Bernhofer lieferte nach Akkordzettel folgende Mengen ab:
+
+|Auftrag | Abgelieferte Menge | Vorgabezeit/Stück |
+|:------:|--------------------|-------------------|
+| A | 400 | 5 |
+| B | 175 | 6 |
+| C | 50 | 12 |
+
+Berechnen Sie den Bruttolohn für Herrn Bernhofer.
+
+
+Der Lagerarbeiter Otto Eberl arbeitete im Abrechnungsmonat 165 Stunden im Akkordlohnsystem. Er lieferte in dieser Zeit 6 600 Einheiten ab. Die Normalleistung einer Lagerarbeiterin bzw. eines Lagerarbeiters bei der Durchführung dieser Tätigkeit beträgt 30 Einheiten in einer Stunde. Der Stundenlohn beträgt 15,00 €. Außerdem soll für die Akkordarbeit ein Akkordzuschlag von 25 % berücksichtigt werden.
+Berechnen Sie a) den Minutenfaktor, b) den Stückgeldakkord, c) den Akkordlohn mithilfe des Stückgeldakkords und d) den Akkordlohn mithilfe des Stückzeitakkords.
+
+
+
+Ermitteln Sie für eine Arbeiterin den Bruttowochenlohn unter Berücksichtigung folgender Bedingungen: 37-Stunden-Woche, 16,40 € Stundenlohn, geleistete Arbeitszeit lt. Stempeluhr 43 Stunden, Überstundenzuschlag 25 %.
+
+
+
+Der Lagerarbeiter Karl Madden arbeitet im Monat Juni insgesamt 168 Stunden. Von dieser Gesamtzeit werden ihm 120 Stunden nach dem Zeitlohnverfahren und die restlichen Stunden nach dem Akkordlohnverfahren vergütet. Der Lohnsatz beträgt 15,10 €; für Akkordarbeit wird ein Akkordzuschlag von 25 % gezahlt. Herr Madden lieferte folgende Menge ab:
+
+
+|Auftrag | Abgelieferte Menge | Vorgabezeit/Stück |
+|:------:|--------------------|-------------------|
+| A | 300 | 6 |
+| B | 65 | 9 |
+| C | 65 | 15 |
+
+Berechnen Sie den Bruttolohn für Herrn Madden.
+
+
+
+Die Lagerarbeiterin Leonie Weibel arbeitete im Abrechnungsmonat 175 Stunden effektiv im Akkordlohnsystem. Sie lieferte in dieser Zeit 31 500 Einheiten ab. Die Normalleistung einer Lagerarbeiterin bzw. eines Lagerarbeiters bei der Durchführung dieser Tätigkeit beträgt 150 Einheiten in einer Stunde. Der Stundenlohn beträgt 15,60 €. Außerdem soll für die Akkordarbeit ein Akkordzuschlag von 25 % berücksichtigt werden.
+Berechnen Sie a) den Minutenfaktor, b) den Stückgeldakkord, c) den Akkordlohn mithilfe des Stückgeldakkords, d) den Akkordlohn mithilfe des Stückzeitakkords, e) den durchschnittlichen Akkordverdienst, f) den von Leonie Weibel erreichten Leistungsgrad.
 </section>
