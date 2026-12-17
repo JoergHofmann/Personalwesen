@@ -2,6 +2,26 @@ h1 {
   text-align: center !important;
 }
 
+
+h2 {
+  margin-top: 5em !important;
+}
+
+
+h3 {
+  margin-top: 3em !important;
+}
+
+h4 {
+  margin-top: 3em !important;
+}
+
+
+.h5 {
+  margin-top: 3em !important;
+}
+
+
 .jhoTitle {
    display: block;
    margin-left: auto;

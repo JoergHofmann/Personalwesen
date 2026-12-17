@@ -18,4 +18,8 @@
 
 @include "lohn-gehalt.md"
 
-@include "uebungen-lohn-gehalt.md"
+@include "uebungen-lohn-gehalt-01.md"
+
+@include "uebungen-lohn-gehalt-02.md"
+
+@include "uebungen-lohn-gehalt-03.md"

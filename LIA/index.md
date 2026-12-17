@@ -6,7 +6,7 @@ title: Personalwesen
 subtitle: Grundlagen für die kaufmännische Ausbildung
 www_cover: job-interview.svg
 date: Dezember 2026
-version: 284d48c
+version: f07f1e1
 
 icon: images/strichmaennchen.png
 date: Dezember 2026
@@ -213,6 +213,7 @@ Die Arbeitnehmerbeiträge der Pflegeversicherung richten sich nach dem Lebensalt
 ### Aufgaben 
 
 <section>
+#### Aufgabe 1
 Geben Sie an, welche Sozialversicherung für welche Aufgabe zuständig ist.
 
 Renten für Hinterbliebene.
@@ -256,7 +257,7 @@ Erlass von Unfallverhütungsvorschriften.
 ]]
 
 
-### Aufgabe
+#### Aufgabe 2
 Welche Versicherung erbringt welche Leistung?
 
 
@@ -447,7 +448,7 @@ Berufsberatung und Arbeitsvermittlung
 
 
 
-### Aufgabe
+#### Aufgabe 3
 
 Was ist die Jahresarbeitsentgeltgrenze?
 
@@ -458,7 +459,7 @@ Was ist die Jahresarbeitsentgeltgrenze?
 
 
 
-### Aufgabe
+#### Aufgabe 4
 
 Was ist die Beitragsbemessungsgrenze?
 
@@ -469,7 +470,8 @@ Was ist die Beitragsbemessungsgrenze?
 [[ ]] Die Einkommenshöchstgrenze der Kranken- **und** Rentenversicherungspflicht.
 
 
-### Aufgabe
+#### Aufgabe 5
+
 Grundsätzlich bringen Arbeitnehmer und Arbeitgeber die Beiträge für die gesetzlichen Sozialversicherungen auf. Welche Aussage zum Sozialversicherungsbrutto ist korrekt?  
 
 [[ ]] Das Sozialversicherungsbrutto ist in jeder Höhe zu verbeitragen.
@@ -480,9 +482,9 @@ Grundsätzlich bringen Arbeitnehmer und Arbeitgeber die Beiträge für die geset
 
 
 
-### Aufgabe
+#### Aufgabe 6
+
 Wer hat den Beitrag zur Unfallversicherung zu tragen?  
-Frage 4 Antwort
 
 [[x]] Arbeitgeber
 [[ ]] Arbeitgeber und Arbeitnehmer je zur Hälfte (Halbteilungsgrundsatz)
@@ -492,7 +494,7 @@ Frage 4 Antwort
 
 
 
-### Aufgabe
+#### Aufgabe 7
 Welche der nachfolgenden Positionen sind nicht Bestandteil der ELStAM? 
 
 [[ ]] Berechnungsfaktor
@@ -503,7 +505,8 @@ Welche der nachfolgenden Positionen sind nicht Bestandteil der ELStAM? 
 
 
 
-### Aufgabe
+#### Aufgabe 8
+
 Welcher Termin ist für die Fälligkeit der Sozialversicherungsbeiträge zutreffend?
 
 [[ ]] Die Sozialversicherungsbeiträge sind zum Monatsletzten fällig.
@@ -514,7 +517,8 @@ Welcher Termin ist für die Fälligkeit der Sozialversicherungsbeiträge zutreff
 
 
 
-### Aufgabe
+#### Aufgabe 9
+
 Welcher Termin ist für die Fälligkeit der Steuerabzugsbeträge zutreffend? 
 
 [[x]] Die einbehaltenen Steuerabzugsbeträge müssen bis zum 10. des Folgemonats an das Finanzamt überwiesen werden.
@@ -526,7 +530,8 @@ Welcher Termin ist für die Fälligkeit der Steuerabzugsbeträge zutreffend? 
 
 
 
-### Aufgabe
+#### Aufgabe 10
+
 Für geringfügig entlohnte Arbeitnehmer ist die Aufbringung der Sozialversicherungsbeiträge abweichend vom Halbteilunggrundsatz geregelt. Welche Aussage hierzu ist korrekt?  
 
 [[ ]] Die zuständigen Sozialversicherungsträger für die geringfügig entlohnten Arbeitnehmer, können wie bei allen anderen Abrechnungsgruppen, frei gewählt werden.
@@ -537,7 +542,8 @@ Für geringfügig entlohnte Arbeitnehmer ist die Aufbringung der Sozialversicher
 
 
 
-### Aufgabe
+#### Aufgabe 11
+
 Für die Lohnabrechnung ist der Arbeitgeber verpflichtet die gesetzlichen Abgaben (Steuern und Sozialversicherungsbeiträge) und den Auszahlungsbetrag für den Arbeitnehmer zu ermitteln. Welche Aussagen hierzu sind richtig?  
 
 [[x ]] Entsprechend müssen in einer Lohnabrechnung das Gesamt-Brutto, der Nettoverdienst und der Auszahlungsbetrag ermittelt und ausgewiesen sein
@@ -549,8 +555,12 @@ Für die Lohnabrechnung ist der Arbeitgeber verpflichtet die gesetzlichen Abgabe
 
 
 
-### Aufgabe
-Die Sozialversicherungen beinhalten unterschiedliche Leistungen. Welche der Sozialversicherungen ist für die genannte Leistungen zuständig? Ärztliche und zahnärztliche Bratung und Behandlung.  
+#### Aufgabe 12
+
+Die Sozialversicherungen beinhalten unterschiedliche Leistungen. Welche der Sozialversicherungen sind für die genannten Leistungen zuständig?
+
+
+Ärztliche und zahnärztliche Bratung und Behandlung.
 
 [[x]] Krankenversicherung
 [[ ]] Rentenversicherung
@@ -559,10 +569,7 @@ Die Sozialversicherungen beinhalten unterschiedliche Leistungen. Welche der Sozi
 [[ ]] Pflegeversicherung
 
 
-
-
-### Aufgabe
-Die Sozialversicherungen beinhalten unterschiedliche Leistungen. Welche der Sozialversicherungen ist für die genannte Leistungen zuständig? Förderung der Arbeitsaufnahme und beruflichen Rehabilitation.  
+Förderung der Arbeitsaufnahme und beruflichen Rehabilitation.  
 
 [[ ]] Pflegeversicherung
 [[x]] Arbeitslosenversicherung
@@ -573,7 +580,8 @@ Die Sozialversicherungen beinhalten unterschiedliche Leistungen. Welche der Sozi
 
 
 
-### Aufgabe
+#### Aufgabe 13
+
 Welche der folgenden Steuerklassen ist für das Fallbeispiel die richtige Steuerklasse?
 
 Die Alleinerziehende Gisela Müller lebt mit Ihren beiden Kindern in einem Haushalt. Sie arbeitet als Sekretärin in Vollzeit.  
@@ -585,10 +593,7 @@ Die Alleinerziehende Gisela Müller lebt mit Ihren beiden Kindern in einem Haush
 [[ ]] I
 
 
-
-
-### Aufgabe
-Welche der folgenden Steuerklassen ist für das Fallbeispiel die richtige Steuerklasse? Der verheiratete Fredo Clausewitz arbeitet als Buchhalter und verdient 3.800,00 €. Seine Ehefrau geht einer geringfügigen Beschäftigung nach.
+Der verheiratete Fredo Clausewitz arbeitet als Buchhalter und verdient 3.800,00 €. Seine Ehefrau geht einer geringfügigen Beschäftigung nach.
 
 [[ ]] I
 [[ ]] IV
@@ -597,10 +602,7 @@ Welche der folgenden Steuerklassen ist für das Fallbeispiel die richtige Steuer
 [[ ]] VI
 
 
-
-
-### Aufgabe
-Welche der folgenden Steuerklassen ist für das Fallbeispiel die richtige Steuerklasse? Das Ärzteehepaar Weiß führt eine gemeinsame Praxis. Beide zahlen sich ein Gehalt von jeweils 4.800,00 € aus.  
+Das Ärzteehepaar Weiß führt eine gemeinsame Praxis. Beide zahlen sich ein Gehalt von jeweils 4.800,00 € aus.  
 
 [[ ]] V
 [[ ]] III
@@ -609,9 +611,7 @@ Welche der folgenden Steuerklassen ist für das Fallbeispiel die richtige Steuer
 [[x]] IV
 
 
-
-### Aufgabe
-Arbeitnehmer werden in Deutschland entsprechend ihrer persönlichen Verhältnisse unterschiedlich besteuert. Ordnen Sie den nachfolgenden Arbeitnehmer der richtigen Steuerklasse zu. Herr Müller übt neben seiner Hauptbeschäftigung in Teilzeit und einem Verdienst von 1.400,00 € monatlich eine weitere Tätigkeit mit einem Verdienst von 650,00 € monatlich aus. Wie wird die Nebentätigkeit besteuert?  
+Herr Müller übt neben seiner Hauptbeschäftigung in Teilzeit und einem Verdienst von 1.400,00 € monatlich eine weitere Tätigkeit mit einem Verdienst von 650,00 € monatlich aus. Wie wird die Nebentätigkeit besteuert?  
 
 [[ ]] III oder IV
 [[x]] VI
@@ -622,7 +622,8 @@ Arbeitnehmer werden in Deutschland entsprechend ihrer persönlichen Verhältniss
 
 
 
-### Aufgabe
+#### Aufgabe 14
+
 Wer ist der Träger für die Arbeitslosenversicherung?   
 
 [[ ]] Deutsche Rentenversicherung
@@ -634,7 +635,8 @@ Wer ist der Träger für die Arbeitslosenversicherung?   
 
 
 
-### Aufgabe
+#### Aufgabe 15
+
 Wer ist der Träger für die gesetzliche Unfallversicherung?   
 
 [[ ]] Gesetzliche Krankenkassen
@@ -646,7 +648,8 @@ Wer ist der Träger für die gesetzliche Unfallversicherung?   
 
 
 
-### Aufgabe 
+#### Aufgabe 16
+ 
 Die Sozialversicherungen beinhalten unterschiedliche Leistungen. Welche der Sozialversicherungen ist für die genannte Leistungen zuständig? Heilbehandlungen nach einem Arbeitsunfall.  
 
 [[ ]]  Pflegeversicherung
@@ -810,17 +813,17 @@ Hinweis: Mehrfachnennungen sind möglich.
 #### Aufgabe 3
 Die elektronische Lohnsteuerabzugsmeldung übermittelt über den Arbeitnehmer einige Informationen. Dazu ist vom Arbeitnehmer die Steuer-Identifikationsnummer erforderlich. Welche Informationen sind in der ELStAM hinterlegt?
 
-Steuerklasse	
+[[X]] Steuerklasse	
 
-Kinderfreibeträge	
+[[X]] Kinderfreibeträge	
 
-Werbungskosten	
+[[ ]] Werbungskosten	
 
-Religionszugehörigkeit	
+[[X]] Religionszugehörigkeit	
 
-Berufsbezeichnung	
+[[ ]] Berufsbezeichnung	
 
-Lohnsteuerfreibeträge	
+[[X]] Lohnsteuerfreibeträge	
 
 
 
@@ -836,7 +839,7 @@ Der Auszug aus den Lohnsteuertabellen liegt vor:
 
 Beantworten Sie nachfolgende Fragen mit richtig oder falsch.
  
-Hinweis: Zahlen in den Fragen kaufmännisch gerundet.
+Hinweis: Zahlen in den Fragen sind kaufmännisch gerundet.
 
 Die TSC Büromöbel GmbH muss bei einem gültigen Beitragssatz 14,6% und einem Zusatzbeitrag von 1,1% insgesamt 536,00 € an die Krankenkasse abführen.	
 
@@ -859,45 +862,105 @@ Mehrfachnennungen sind möglich.
 
 Heilbehandlung nach Arbeitsunfall.
 
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[X]] Unfallversicherung
+
 Förderung der Arbeitsaufnahme und beruflichen Rehabilitation.
+
+[[X]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[X]] Arbeitslosenversicherung
+[[X]] Unfallversicherung
 
 Altersruhegeld und Witwen- und Waisenrennte.
 
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[X]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
 Krankengeld ab der 7. Woche.
+
+[[X]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
 
 Häusliche und stationäre Pflege.
 
+[[ ]] Krankenversicherung
+[[X]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
 Ärztliche und zahnärztliche Bratung und Behandlung.
+
+[[X]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
 
 Erwerbsminderungsrente.
 
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[X]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
 Kurzarbeitergeld. 
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[X]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
 
 
 
 #### Aufgabe 6
 Welche Aussagen zu den Buchungen im Personalbereich sind richtig?
 
-a. Die Beiträge zu den Sozialversicherungen (AN + AG) werden am drittletzten Bankarbeitstag vereinnahmt.
+[[X]] a. Die Beiträge zu den Sozialversicherungen (AN + AG) werden am drittletzten Bankarbeitstag vereinnahmt.
 
-b. Vermögenswirksame Leistungen werden auf dem Konto Verbindlichkeiten gegenüber Mitarbeitern verbucht.
+[[ ]] b. Vermögenswirksame Leistungen werden auf dem Konto Verbindlichkeiten gegenüber Mitarbeitern verbucht.
 
-c. Die einbehaltenen Steuerabzugsbeträge müssen bis zum 10. des Folgemonats an das Finanzamt überwiesen werden.
+[[X]] c. Die einbehaltenen Steuerabzugsbeträge müssen bis zum 10. des Folgemonats an das Finanzamt überwiesen werden.
 
-d. Der Arbeitgeberanteil zu den Sozialversicherungen fließt als Aufwand auf dem Konto Versicherungsbeiträge.
+[[ ]] d. Der Arbeitgeberanteil zu den Sozialversicherungen fließt als Aufwand auf dem Konto Versicherungsbeiträge.
 
-e. Lohn- und Gehaltszahlungen unterliegen dem verminderten Umsatzsteuersatz von 7%.
+[[ ]] e. Lohn- und Gehaltszahlungen unterliegen dem verminderten Umsatzsteuersatz von 7%.
 
 
 
 #### Aufgabe 7
 Weisen Sie den Beispielen die richtige Personalzusatzkostenart zu.
+
 Urlaubsentgelt	
+[[ tarifliche Zusatzkosten | freiwillige Zusatzkosten | gesetzliche Zusatzkosten ]]
+
 Urlaubsgeld	
+[[ tarifliche Zusatzkosten | freiwillige Zusatzkosten | gesetzliche Zusatzkosten ]]
+
 Personalrabatte	
+[[ tarifliche Zusatzkosten | freiwillige Zusatzkosten | gesetzliche Zusatzkosten ]]
+
 Fahrtkostenzuschüsse	
+[[ tarifliche Zusatzkosten | freiwillige Zusatzkosten | gesetzliche Zusatzkosten ]]
+
 vermögenswirksame Leistungen	
+[[ tarifliche Zusatzkosten | freiwillige Zusatzkosten | gesetzliche Zusatzkosten ]]
+
 gesetzliche Unfallversicherung	
+[[ tarifliche Zusatzkosten | freiwillige Zusatzkosten | gesetzliche Zusatzkosten ]]
 
 
 
@@ -916,27 +979,49 @@ Ergebniseingabe ganzzahlig ohne Tausendertrennpunkt und Kommastelle.
 #### Aufgabe 9
 Welche Aussagen zu den Sozialversicherungen treffen zu?   (3 richtige Antworten!)
 
-a. Der Träger der Rentenversicherung ist die Bundesagentur für Arbeit, da Zeiten von Arbeitslosigkeit nachversichert werden.
+[[ ]] a. Der Träger der Rentenversicherung ist die Bundesagentur für Arbeit, da Zeiten von Arbeitslosigkeit nachversichert werden.
 
-b. Liegt das Einkommen oberhalb der Beitragsbemessungsgrenze fallen keinerlei Sozialversicherungsbeiträge an.
+[[ ]] b. Liegt das Einkommen oberhalb der Beitragsbemessungsgrenze fallen keinerlei Sozialversicherungsbeiträge an.
 
-c. Die Rentenversicherung funktioniert mittels eines Umlageverfahrens, d.h. die es ist keine Kapitalbildung wie bei einer Lebensversicherung vorgesehen.
+[[X]] c. Die Rentenversicherung funktioniert mittels eines Umlageverfahrens, d.h. die es ist keine Kapitalbildung wie bei einer Lebensversicherung vorgesehen.
 
-d. Die Unfallversicherung wird paritätisch zwischen Arbeitgeber und Arbeitnehmer aufgeteilt.
+[[ ]] d. Die Unfallversicherung wird paritätisch zwischen Arbeitgeber und Arbeitnehmer aufgeteilt.
 
-e. Alle Arbeitnehmer sind in den Sozialversicherungen pflichtversichert. Ausnahmen bestehen u.a. für geringfügig Beschäftigte.
+[[X]] e. Alle Arbeitnehmer sind in den Sozialversicherungen pflichtversichert. Ausnahmen bestehen u.a. für geringfügig Beschäftigte.
 
-f. Die Unfallversicherung greift sowohl bei Arbeits- und Wegeunfällen, als auch bei Unfallverhütungsmaßnahmen.
+[[X]] f. Die Unfallversicherung greift sowohl bei Arbeits- und Wegeunfällen, als auch bei Unfallverhütungsmaßnahmen.
 
 
 
 #### Aufgabe 10
 Wählen Sie richtigen Buchungssätze zu folgenden Geschäftsfällen aus.
-    1. Gehaltszahlungen mit Lohn- und Kirchensteuer und Sozialversicherungsbeiträge (AN-Anteil) per Banküberweisung
-    2. Anteilmäßig Arbeitgeberanteil zu Sozialversicherungen.
-    3. Überweisung der einbehaltenen Steuerbeträge per Banküberweisung.
-    4. Bankeinzug der Sozialversicherungsbeiträge (AN + AG).
+
+   1. Gehaltszahlungen mit Lohn- und Kirchensteuer und Sozialversicherungsbeiträge (AN-Anteil) per Banküberweisung
+
+   2. Anteilmäßig Arbeitgeberanteil zu Sozialversicherungen.
+
+   3. Überweisung der einbehaltenen Steuerbeträge per Banküberweisung.
+
+   4. Bankeinzug der Sozialversicherungsbeiträge (AN + AG).
+
 </section>
+
+
+1. Es lässt sich feststellen, dass die Lohnanreizsysteme immer mehr durch den Zeitlohn verdrängt werden. Die Gewerkschaften haben als Ziel, die Akkordlöhne abzubauen. Nennen Sie Argumente, die gegen den Akkordlohn sprechen.
+
+2. Ein Akkordarbeiter erstellt 1 200 Formstücke in 190 Stunden. Er erhält einen Mindestlohn je Stunde von 10,00 EUR zuzüglich 20 % Akkordzuschlag. Wie hoch ist sein Lohn, wenn die Vorgabezeit 10 Minuten je Stück beträgt?
+
+3. Eine Gewerkschaft hat als erklärtes Ziel ihrer Tarifpolitik die – Beseitigung der Altersklassen, – Sicherung der Effektivverdienste, – Erhöhung der Anzahl von Gehaltsgruppen.
+a) Prüfen Sie, welche Lohnformen durch diese Änderungen betroffen werden und welche Lohnbestandteile zu ändern sind.
+b) Entscheiden Sie, ob durch diese Forderungen der Leistungslohn verstärkt wird.
+
+4. Stückgeldakkord und Stückzeitakkord kommen zum gleichen Ergebnis! Weisen Sie das an folgendem Beispiel nach: Mindestlohn 8,00 EUR Normalleistung 5 Stück/Stunde Akkordzuschlag 25 % Istleistung 50 Stück an einem 8‑Stunden‑Tag Errechnen Sie den Akkordlohn nach beiden Verfahren.
+
+5. gegeben sind: Akkordrichtsatz 15,00 EUR, Normalleistung 20 Stück Ermitteln Sie die Vorgabezeit.
+
+7. Für eine Arbeit mit Prämienlohn liegen folgende Zahlen vor: Stundenlohn 10,00 EUR Prämie für 1 Std. Zeitersparnis 10 % vom Stundenlohn Vorgabezeit 5 Stunden 2 Std. Zeitersparnis 20 % vom Stundenlohn Benötigte Zeit 4 Stunden Berechnen Sie den Lohn.
+
+8. Aussagen zur Entlohnung: a) Es ist nur gerecht, wenn jeder den gleichen Lohn erhält. b) Der Lohn soll entsprechend der Bedürftigkeit der Personen verteilt werden. c) Der Lohn muss leistungsbezogen sein. Diskutieren Sie diese Aussagen.
 
 
 

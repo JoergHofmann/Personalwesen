@@ -598,17 +598,17 @@ Hinweis: Mehrfachnennungen sind möglich.
 #### Aufgabe 3
 Die elektronische Lohnsteuerabzugsmeldung übermittelt über den Arbeitnehmer einige Informationen. Dazu ist vom Arbeitnehmer die Steuer-Identifikationsnummer erforderlich. Welche Informationen sind in der ELStAM hinterlegt?
 
-Steuerklasse	
+[[X]] Steuerklasse	
 
-Kinderfreibeträge	
+[[X]] Kinderfreibeträge	
 
-Werbungskosten	
+[[ ]] Werbungskosten	
 
-Religionszugehörigkeit	
+[[X]] Religionszugehörigkeit	
 
-Berufsbezeichnung	
+[[ ]] Berufsbezeichnung	
 
-Lohnsteuerfreibeträge	
+[[X]] Lohnsteuerfreibeträge	
 
 
 
@@ -624,7 +624,7 @@ Der Auszug aus den Lohnsteuertabellen liegt vor:
 
 Beantworten Sie nachfolgende Fragen mit richtig oder falsch.
  
-Hinweis: Zahlen in den Fragen kaufmännisch gerundet.
+Hinweis: Zahlen in den Fragen sind kaufmännisch gerundet.
 
 Die TSC Büromöbel GmbH muss bei einem gültigen Beitragssatz 14,6% und einem Zusatzbeitrag von 1,1% insgesamt 536,00 € an die Krankenkasse abführen.	
 
@@ -647,45 +647,105 @@ Mehrfachnennungen sind möglich.
 
 Heilbehandlung nach Arbeitsunfall.
 
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[X]] Unfallversicherung
+
 Förderung der Arbeitsaufnahme und beruflichen Rehabilitation.
+
+[[X]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[X]] Arbeitslosenversicherung
+[[X]] Unfallversicherung
 
 Altersruhegeld und Witwen- und Waisenrennte.
 
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[X]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
 Krankengeld ab der 7. Woche.
+
+[[X]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
 
 Häusliche und stationäre Pflege.
 
+[[ ]] Krankenversicherung
+[[X]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
 Ärztliche und zahnärztliche Bratung und Behandlung.
+
+[[X]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
 
 Erwerbsminderungsrente.
 
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[X]] Rentenversicherung
+[[ ]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
+
 Kurzarbeitergeld. 
+
+[[ ]] Krankenversicherung
+[[ ]] Pflegeversicherung
+[[ ]] Rentenversicherung
+[[X]] Arbeitslosenversicherung
+[[ ]] Unfallversicherung
 
 
 
 #### Aufgabe 6
 Welche Aussagen zu den Buchungen im Personalbereich sind richtig?
 
-a. Die Beiträge zu den Sozialversicherungen (AN + AG) werden am drittletzten Bankarbeitstag vereinnahmt.
+[[X]] a. Die Beiträge zu den Sozialversicherungen (AN + AG) werden am drittletzten Bankarbeitstag vereinnahmt.
 
-b. Vermögenswirksame Leistungen werden auf dem Konto Verbindlichkeiten gegenüber Mitarbeitern verbucht.
+[[ ]] b. Vermögenswirksame Leistungen werden auf dem Konto Verbindlichkeiten gegenüber Mitarbeitern verbucht.
 
-c. Die einbehaltenen Steuerabzugsbeträge müssen bis zum 10. des Folgemonats an das Finanzamt überwiesen werden.
+[[X]] c. Die einbehaltenen Steuerabzugsbeträge müssen bis zum 10. des Folgemonats an das Finanzamt überwiesen werden.
 
-d. Der Arbeitgeberanteil zu den Sozialversicherungen fließt als Aufwand auf dem Konto Versicherungsbeiträge.
+[[ ]] d. Der Arbeitgeberanteil zu den Sozialversicherungen fließt als Aufwand auf dem Konto Versicherungsbeiträge.
 
-e. Lohn- und Gehaltszahlungen unterliegen dem verminderten Umsatzsteuersatz von 7%.
+[[ ]] e. Lohn- und Gehaltszahlungen unterliegen dem verminderten Umsatzsteuersatz von 7%.
 
 
 
 #### Aufgabe 7
 Weisen Sie den Beispielen die richtige Personalzusatzkostenart zu.
+
 Urlaubsentgelt	
+[[ tarifliche Zusatzkosten | freiwillige Zusatzkosten | gesetzliche Zusatzkosten ]]
+
 Urlaubsgeld	
+[[ tarifliche Zusatzkosten | freiwillige Zusatzkosten | gesetzliche Zusatzkosten ]]
+
 Personalrabatte	
+[[ tarifliche Zusatzkosten | freiwillige Zusatzkosten | gesetzliche Zusatzkosten ]]
+
 Fahrtkostenzuschüsse	
+[[ tarifliche Zusatzkosten | freiwillige Zusatzkosten | gesetzliche Zusatzkosten ]]
+
 vermögenswirksame Leistungen	
+[[ tarifliche Zusatzkosten | freiwillige Zusatzkosten | gesetzliche Zusatzkosten ]]
+
 gesetzliche Unfallversicherung	
+[[ tarifliche Zusatzkosten | freiwillige Zusatzkosten | gesetzliche Zusatzkosten ]]
 
 
 
@@ -704,24 +764,29 @@ Ergebniseingabe ganzzahlig ohne Tausendertrennpunkt und Kommastelle.
 #### Aufgabe 9
 Welche Aussagen zu den Sozialversicherungen treffen zu?   (3 richtige Antworten!)
 
-a. Der Träger der Rentenversicherung ist die Bundesagentur für Arbeit, da Zeiten von Arbeitslosigkeit nachversichert werden.
+[[ ]] a. Der Träger der Rentenversicherung ist die Bundesagentur für Arbeit, da Zeiten von Arbeitslosigkeit nachversichert werden.
 
-b. Liegt das Einkommen oberhalb der Beitragsbemessungsgrenze fallen keinerlei Sozialversicherungsbeiträge an.
+[[ ]] b. Liegt das Einkommen oberhalb der Beitragsbemessungsgrenze fallen keinerlei Sozialversicherungsbeiträge an.
 
-c. Die Rentenversicherung funktioniert mittels eines Umlageverfahrens, d.h. die es ist keine Kapitalbildung wie bei einer Lebensversicherung vorgesehen.
+[[X]] c. Die Rentenversicherung funktioniert mittels eines Umlageverfahrens, d.h. die es ist keine Kapitalbildung wie bei einer Lebensversicherung vorgesehen.
 
-d. Die Unfallversicherung wird paritätisch zwischen Arbeitgeber und Arbeitnehmer aufgeteilt.
+[[ ]] d. Die Unfallversicherung wird paritätisch zwischen Arbeitgeber und Arbeitnehmer aufgeteilt.
 
-e. Alle Arbeitnehmer sind in den Sozialversicherungen pflichtversichert. Ausnahmen bestehen u.a. für geringfügig Beschäftigte.
+[[X]] e. Alle Arbeitnehmer sind in den Sozialversicherungen pflichtversichert. Ausnahmen bestehen u.a. für geringfügig Beschäftigte.
 
-f. Die Unfallversicherung greift sowohl bei Arbeits- und Wegeunfällen, als auch bei Unfallverhütungsmaßnahmen.
+[[X]] f. Die Unfallversicherung greift sowohl bei Arbeits- und Wegeunfällen, als auch bei Unfallverhütungsmaßnahmen.
 
 
 
 #### Aufgabe 10
 Wählen Sie richtigen Buchungssätze zu folgenden Geschäftsfällen aus.
-    1. Gehaltszahlungen mit Lohn- und Kirchensteuer und Sozialversicherungsbeiträge (AN-Anteil) per Banküberweisung
-    2. Anteilmäßig Arbeitgeberanteil zu Sozialversicherungen.
-    3. Überweisung der einbehaltenen Steuerbeträge per Banküberweisung.
-    4. Bankeinzug der Sozialversicherungsbeiträge (AN + AG).
+
+   1. Gehaltszahlungen mit Lohn- und Kirchensteuer und Sozialversicherungsbeiträge (AN-Anteil) per Banküberweisung
+
+   2. Anteilmäßig Arbeitgeberanteil zu Sozialversicherungen.
+
+   3. Überweisung der einbehaltenen Steuerbeträge per Banküberweisung.
+
+   4. Bankeinzug der Sozialversicherungsbeiträge (AN + AG).
+
 </section>
