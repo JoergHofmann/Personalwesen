@@ -6,7 +6,7 @@ title: Personalwesen
 subtitle: Grundlagen für die kaufmännische Ausbildung
 www_cover: job-interview.svg
 date: Dezember 2026
-version: 4ff6732
+version: 36e766d
 
 icon: images/strichmaennchen.png
 date: Dezember 2026
@@ -650,12 +650,12 @@ Wer ist der Träger für die gesetzliche Unfallversicherung?   
 
 #### Aufgabe 16
  
-Die Sozialversicherungen beinhalten unterschiedliche Leistungen. Welche der Sozialversicherungen ist für die genannte Leistungen zuständig? Heilbehandlungen nach einem Arbeitsunfall.  
+Heilbehandlungen nach einem Arbeitsunfall.  
 
 [[ ]]  Pflegeversicherung
 [[ ]]  Rentenversicherung
-[[ ]]  Unfallversicherung
-[[x]]  Krankenversicherung
+[[X]]  Unfallversicherung
+[[ ]]  Krankenversicherung
 [[ ]]  Arbeitslosenversicherung
 
 

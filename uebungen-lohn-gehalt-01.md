@@ -438,12 +438,12 @@ Wer ist der Träger für die gesetzliche Unfallversicherung?   
 
 #### Aufgabe 16
  
-Die Sozialversicherungen beinhalten unterschiedliche Leistungen. Welche der Sozialversicherungen ist für die genannte Leistungen zuständig? Heilbehandlungen nach einem Arbeitsunfall.  
+Heilbehandlungen nach einem Arbeitsunfall.  
 
 [[ ]]  Pflegeversicherung
 [[ ]]  Rentenversicherung
-[[ ]]  Unfallversicherung
-[[x]]  Krankenversicherung
+[[X]]  Unfallversicherung
+[[ ]]  Krankenversicherung
 [[ ]]  Arbeitslosenversicherung
 
 
