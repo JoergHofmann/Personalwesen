@@ -6,7 +6,7 @@ title: Personalwesen
 subtitle: Grundlagen für die kaufmännische Ausbildung
 www_cover: job-interview.svg
 date: Dezember 2026
-version: 36e766d
+version: a19a4a7
 
 icon: images/strichmaennchen.png
 date: Dezember 2026
@@ -30,125 +30,8 @@ Rechtsstand: 2026
 
 ## Aufgaben und Ziele des Personalwesens
 
-## Was ist eigentlich das Personalwesen?
-
-Das [Personalwesen](https://de.wikipedia.org/wiki/Personalwesen), auch Personalwirtschaft, Personalmanagement, englisch human resource management, Abkürzung HRM, oder workforce management genannt,
-nnerhalb der ist der Teil der Betriebswirtschaft, der sich mit dem Produktionsfaktor Arbeit befasst. Innerhalb der [betrieblichen Funktionen](https://de.wikipedia.org/wiki/Betriebliche_Funktion) zählt
-sie zu den Querschnittsfunktionen.
-
-Die wichtigsten Aufgaben sind
-
-- Personalbeschaffung,
-- Personaleinsatz,
-- Personalführung,
-- Personalentwicklung,
-- Entgeltgestaltung und
-- Personalverwaltung
-
-Man kann das Personalwesen auch mit der Logistik vergleichen, der [logistische Auftrag](https://de.wikipedia.org/wiki/Logistik#Aufgaben) besteht darin,
-
-- die richtige Menge,
-- der richtigen Objekte,
-- am richtigen Ort,
-- zum richtigen Zeitpunkt,
-- in der richtigen Qualität,
-- zu den richtigen Kosten
-
-zur Verfügung zu stellen.
-
-
-
-
-
-
 
 ## Personalbeschaffung
-
-### Personalstatistik
-
-Sinnvollerweise beginnt jeder Beschaffungsvorgang mit einer Analyse des aktuellen Bestandes (oder sollte es wenigstens).
-m Personalwesen geschieht dies im Rahmen der **Personalstatistik**. Hier werden alle relevanten Daten gesammelt und aufbereitet.
-Die Personalstatistik dient so der
-
-- Information
-- Kontrolle
-- Dokumentation und als
-- Entscheidungshilfe
-
-Viele Daten werden dabei zu Kennzahlen aufbereitet, die ausführliche Informationen zur **Personalstruktur** liefern.
-Da die meisten Kennzahlen Anteile oder Verhältnisse darstellen, werden sie meist als Prozentzahlen geschrieben. Typische Kennzahlen sind:
-
-$$
- \begin{align*}
-   \text{Angestelltenquote} &= \frac{\text{Angestellte}}{\text{Gesamtbelegschaft}} \times 100\% \\[3em]
-
- \text{Qualifikationsquote} &= \frac{\text{Mitarbeiter/-innen\ mit\ höherer\ Qualifikation}}{\text{Gesamtbelegschaft}} \times 100\% \\[3em]
-
- \text{Altersstruktur} &= \frac{\text{Beschäftigte\ einer\ Altersgruppe}}{\text{Gesamtbelegschaft}} \times 100\% \\[3em]
-
-
- \text{Geschlechterstruktur (Frauenquote)} &= \frac{\text{weibliche\ Beschäftigte}}{\text{Gesamtbelegschaft}} \times 100\% \\[3em]
-
- \text{Fehlzeitenquote} &= \frac{\text{Fehltage}}{\text{Arbeitstage im Jahr}}  \times 100\% \\[1em]
-\text{bzw.} &= \frac{\text{Fehlstunden}}{\text{Gesamtarbeitsstunden}} \times 100\% \\[3em]
-
- \text{Fluktuationsquote (nach BDA)} &= \frac{\text{Abgänge je Rechnungsperiode}}{\text{Zahl der Mitarbeiter/-innen (Ø Personalbestand)}} \times 100\% 
-\end{align*}
-$$
-
-### Gesamtwirtschaftliche Faktoren
-
-* saisonale Faktoren
-
-* konjunkturelle, wirtschaftliche Faktoren
-
-
-### Quantitativer Personalbedarf
-
-#### Kennzahlenmethode
-
-#### Stellenplanmethode
-
-
-### Qualitativer Personalbedarf
-
-
-
-- Personalbedarf
-- Einstellungsverfahren
-- Personalentwicklung
-- Motivation und Personalführung
-- Beurteilung und Qualifikation
-- Teams und Projekte
-- Humanisierung, Work-Life-Balance
-
-
-
-### Übungen
-
-
-<section>
-#### Aufgabe 1 
-Führen die nachfolgenden Ereignisse zu einem Personalmehr- oder -minderbedarf?
-
-Ein Mitarbeiter im Lager erreicht Renteneintrittsalter:
-[[(Personalmehrbedarf) | Personalminderbedarf]]
-
-Eine Mitarbeiterin in der Personalabteilung geht nächsten Monat in Mutterschutz:  
-[[(Personalmehrbedarf) | Personalminderbedarf]]
-
-Die Auszubildende zur Kauffrau Büromanagement wird nach erfolgreicher Abschlussprüfung fest übernommen:  
-[[Personalmehrbedarf | (Personalminderbedarf)]]
-
-Ein Mitarbeiter in der Fertigung kündigt zum nächsten Monat:  
-[[(Personalmehrbedarf) | Personalminderbedarf]]
-
-Als Elternzeitvertretung wird eine neue Kollegin für die Buchhaltung eingestellt:  
-[[Personalmehrbedarf | (Personalminderbedarf)]]
-
-Die Assistentin der Geschäftsleitung nimmt zum 1. Oktober ein Studium auf:  
-[[(Personalmehrbedarf) | Personalminderbedarf]]
-</section>
 
 
 
@@ -192,13 +75,49 @@ ansparen, sondern durch die Beiträge der Versicherten finanziert. Man spricht d
 Die Beiträge zur Unfallversicherung zahlen die Arbeitgeber alleine, die übrigen Beiträge werden zwischen Arbeitgebern
 und Arbeitnehmern aufgeteilt. Die derzeitigen (2026) sind
 
-|Versicherung | Beitrag | AG | AN |
-|-------------|:-------:|:--:|:--:|
-| Krankenversicherung | 14,6% | 7,3% | 7,3% |
-| Rentenversicherung | 18,6% | 9,3% | 9,3% |
-| Pflegeversicherung | 3,6% | 1,8% | 2,4%, 1,8%, 1,55%, 1,3%, 1,05%, 0,80% |
 
-Die Arbeitnehmerbeiträge der Pflegeversicherung richten sich nach dem Lebensalter und der Kinderzahl:
+#### Die Krankenversicherung
+|                         |                           |
+|------------------------:|:--------------------------|
+|Aufgabe: | Übernahme der Risiken durch Krankheit |
+|         |     |
+|Träger:  | AOK und alle Ersatzkassen   |
+|        |         |
+|Versicherungspflicht: | Arbeiterinnen und Arbeiter sowie Angestellte Auszubildende, Arbeitslose, wenn sie Leistungen von der Bundesagentur für Arbeit beziehen, Rentnerinnen und Rentner |
+|         |    |
+|Leistungen:  |– Vorsorgeuntersuchungen, Heil-und Hilfsmittel – ärztliche und zahnärztliche Beratung, Untersuchung und Behandlung – verordnungsfähige Arznei-und Verbandmittel – Krankenhausbehandlung – Krankengeld (ab der 7. Woche)             |
+|   |     |
+|Beiträge: |    |
+|Regelsatz:     | 14,6%        |
+|AN: | 7,3%|
+|AG: | 7,3%  |
+|      |     |
+|Beitragsbemessungsgrenze:   |   | 
+|Alte Länder: |4.987,50       |
+|Neue Länder: |4.987,50       |
+
+
+#### Die Pflegeversicherung
+
+|                         |                           |
+|------------------------:|:--------------------------|
+|Aufgabe: | Absicherung bei Pflegebedürftigkeit |
+|         |      |
+|Träger:   |  Pflegekassen bei den gesetzlichen Krankenkassen |
+|        |         |
+|Pflicht: | Alle pflicht- oder freiwillig versicherte Mitglieder der gesetzlichen Krankenkassen |
+|         |   |
+|Leistungen:  | Häusliche und stationäre Pflege; Pflegegeld und Sachleistungen |
+|   |     |
+|Beiträge:     |  |
+| Regelsatz: |  3,6% |
+| Beitrag AG: | 1,8% |
+| Beitrag AN:| 2,4%, 1,8%, 1,55%, 1,3%, 1,05%, 0,80% \*) |
+|           |        |
+| Beitragsbemessungsgrenze: | 4.987,50|
+
+
+\*) Die Arbeitnehmerbeiträge der Pflegeversicherung richten sich nach dem Lebensalter und der Kinderzahl:
 
 * Kinderlos ab 23 Jahren: 4,20 % (3,60 % Basis + 0,60 % Zuschlag; AN-Anteil 2,40 %, AG-Anteil 1,80 %)
 * Kinderlos unter 23 Jahren / vor dem 01.01.1940 geboren: 3,60 % (kein Zuschlag)
@@ -207,6 +126,103 @@ Die Arbeitnehmerbeiträge der Pflegeversicherung richten sich nach dem Lebensalt
 * 3 Kinder unter 25 Jahren: 3,10 % (-0,50 % Abschlag; AN-Anteil 1,30 %)
 * 4 Kinder unter 25 Jahren: 2,85 % (-0,75 % Abschlag; AN-Anteil 1,05 %)
 * 5 und mehr Kinder unter 25 Jahren: 2,60 % (-1,00 % Abschlag; AN-Anteil 0,80 %) 
+
+
+
+
+
+#### Die Rentenversicherung
+
+|                         |                           |
+|------------------------:|:--------------------------|
+|Aufgabe: | – Zahlung von Renten im Alter und wegen Berufs-und Erwerbsunfähigkeit – Erhalt, Verbesserung und Wiederherstellung der Erwerbsfähigkeit – Renten für Hinterbliebene |
+|     |     |
+|Träger: |Deutsche Rentenversicherung |
+|     |     |
+|Versicherungspflicht: | – alle gegen Entgelt beschäftigten Arbeiterinnen und Arbeiter, Angestellte, Auszubildende – freiwilliger Wehrdienst, Bundesfreiwilligendienst – Selbstständige auf Antrag   |
+|     |     |
+|Leistungen:     | – Altersruhegeld, Witwen-, Waisenrente – Zwischen 2012 und 2029 steigt das gesetzliche Renteneintrittsalter von 65 auf 67 Jahre. – Erwerbsminderungsrente – abschlagsfreie Rente nach 45 Beitragsjahren ab dem 63. Lebensjahr möglich     |
+|     |     |
+|Beiträge:     |     |
+|Regelsatz:     | 18,6%     |
+|AG:     |9,3%      |
+|AN:     |9,3%      |
+|Beitragsbemessungsgrenze:     |     |
+|Alte Bundesländer:     | 7.300,00     |
+|Neue Bundesländer:    |  7.100,00    |
+
+
+
+#### Die Arbeitslosenversicherung
+
+|                         |                           |
+|------------------------:|:--------------------------|
+|Aufgabe: | Erreichung und Erhalt eines hohen Beschäftigungsstandes, Hilfe bei Arbeitslosigkeit |
+|     |     |
+|Träger: | Bundesagentur für Arbeit, Arbeitsagenturen |
+|     |     |
+|Versicherungspflicht: | Alle gegen Entgelt beschäftigten Arbeitnehmerinnen und Arbeitnehmer, Auszubildende, Teilnehmende am freiwilligen Wehrdienst und am Bundesfreiwilligendienst    |
+|     |     |
+|Leistungen:     | Förderung der beruflichen Bildung durch Ausbildung, Fortbildung und Umschulung. Förderung der Arbeitsaufnahme, berufliche Rehabilitation, Kurzarbeitergeld, Arbeitslosengeld (60 % ohne Kind, 67 % mit Kind des durchschnittlichen Nettoentgelts) und Bürgergeld (2023: 502,00 € für Alleinstehende, 451,00 € je Partner für Paare, 402,00 € für nicht-erwerbstätige Erwachsene unter 25 Jahren im Haushalt der Eltern, Kinder und Jugendliche je nach Alter) – Berufsberatung und Arbeitsvermittlung     |
+|     |     |
+|Beiträge:     |      |
+|Regelsatz:     | 2,6%  |
+|AG:     | 1,3% |
+|AN:     | 1,3% | 
+|Beitragsbemessungsgrenze:     |     |
+|Alte Bundesländer:     | 7.300,00 | 
+|Neue Bundesländer:     | 7.100,00 |
+
+
+
+
+
+### Steuerliche Abzüge
+
+#### Die Lohnsteuer als Form der Einkommenssteuer
+
+Das [Einkommensteuergesetz](https://www.gesetze-im-internet.de/estg/index.html) (EStG) kennt genau sieben Einkunftsarten, die zu versteuern sind:
+
++ Einkünfte aus Land- und Forstwirtschaft (§§ 13–14a EStG)
++ Einkünfte aus Gewerbebetrieb (§§ 15–17 EStG)
++ Einkünfte aus selbständiger Arbeit (§ 18 EStG)
++ Einkünfte aus nichtselbständiger Arbeit (§§ 19–19a EStG)
++ Einkünfte aus Kapitalvermögen (§ 20 EStG)
++ Einkünfte aus Vermietung und Verpachtung (§ 21 EStG)
++ Sonstige Einkünfte (§§ 22–23 EStG)
+
+Die Lohnsteuer ist eine besondere Erhebungsform, bei der der Arbeitgeber die Lohnsteuer berechnet, vom Lohn/Gehalt einbehält und an das Finanzamt abführt. Zwar ist der Arbeitnehmer weiterhin der Steuerschuldner, jedoch haftet der Arbeitgeber dafür, dass die Lohnsteuer korrekt einbehalten und abgeführt wird. Am Jahresende werden alle Einkünfte zusammengezählt, daraus wird die zu zahlende Steuer bestimmt. Die einbehaltene Lohnsteuer wird als Vorauszahlung angerechnet. Ist die einbehaltener Lohnsteuer größer als die ermittelte Jahressteuer gibt es eine Erstattung.
+
+
+|
+|:-:|---------------------------------------------------------------------------------------------------------------------------|
+|I   | Arbeitnehmerinnen und Arbeitnehmer, die ledig sind, oder Verheiratete, die verwitwet oder geschieden sind|
+|II  | die in der Steuerklasse I genannten Personen, wenn ihnen der [Entlastungsfreibetrag für Alleinerziehende](https://www.gesetze-im-internet.de/estg/__24b.htmlzusteht) |
+|III | verheiratete Arbeitnehmerinnen und Arbeitnehmer, wenn die Ehegattin bzw. der Ehegatte keinen Arbeitslohn bezieht oder in die Steuerklasse V eingestuft ist |
+|IV  | verheiratete Arbeitnehmerinnen und Arbeitnehmer, wenn beide Eheleute Arbeitslohn beziehen |
+|V   | verheiratete Arbeitnehmerinnen und Arbeitnehmer, wenn die Ehegattin bzw. der Ehegatte ebenfalls Arbeitslohn bezieht und die Einstufung der Ehegattin oder des Ehegatten in die Steuerklasse III auf Antrag beider Eheleute erfolgt |
+|VI  | Arbeitnehmerinnen und Arbeitnehmer, die gleichzeitig Arbeitslohn von mehreren Arbeitgebern beziehen; Eintragung auf der zweiten oder jeder weiteren Steuerkarte. |
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -258,6 +274,7 @@ Erlass von Unfallverhütungsvorschriften.
 
 
 #### Aufgabe 2
+
 Welche Versicherung erbringt welche Leistung?
 
 
@@ -591,33 +608,37 @@ Die Alleinerziehende Gisela Müller lebt mit Ihren beiden Kindern in einem Haush
 [[ ]] III
 [[ ]] IV
 [[ ]] V
+[[ ]] VI
 
 
 Der verheiratete Fredo Clausewitz arbeitet als Buchhalter und verdient 3.800,00 €. Seine Ehefrau geht einer geringfügigen Beschäftigung nach.
 
 [[ ]] I
 [[ ]] II
-[[ ]] IV
 [[x]] III
+[[ ]] IV
+[[ ]] V
 [[ ]] VI
 
 
 Das Ärzteehepaar Weiß führt eine gemeinsame Praxis. Beide zahlen sich ein Gehalt von jeweils 4.800,00 € aus.  
 
-[[ ]] V
-[[ ]] III
 [[ ]] I
 [[ ]] II
+[[ ]] III
 [[x]] IV
+[[ ]] V
+[[ ]] VI
 
 
 Herr Müller übt neben seiner Hauptbeschäftigung in Teilzeit und einem Verdienst von 1.400,00 € monatlich eine weitere Tätigkeit mit einem Verdienst von 650,00 € monatlich aus. Wie wird die Nebentätigkeit besteuert?  
 
-[[ ]] III oder IV
-[[x]] VI
 [[ ]] I
-[[ ]] IV
 [[ ]] II
+[[ ]] III
+[[ ]] IV
+[[ ]] V
+[[x]] VI
 
 
 

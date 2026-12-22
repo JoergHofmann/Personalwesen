@@ -46,6 +46,7 @@ Erlass von Unfallverhütungsvorschriften.
 
 
 #### Aufgabe 2
+
 Welche Versicherung erbringt welche Leistung?
 
 
@@ -379,33 +380,37 @@ Die Alleinerziehende Gisela Müller lebt mit Ihren beiden Kindern in einem Haush
 [[ ]] III
 [[ ]] IV
 [[ ]] V
+[[ ]] VI
 
 
 Der verheiratete Fredo Clausewitz arbeitet als Buchhalter und verdient 3.800,00 €. Seine Ehefrau geht einer geringfügigen Beschäftigung nach.
 
 [[ ]] I
 [[ ]] II
-[[ ]] IV
 [[x]] III
+[[ ]] IV
+[[ ]] V
 [[ ]] VI
 
 
 Das Ärzteehepaar Weiß führt eine gemeinsame Praxis. Beide zahlen sich ein Gehalt von jeweils 4.800,00 € aus.  
 
-[[ ]] V
-[[ ]] III
 [[ ]] I
 [[ ]] II
+[[ ]] III
 [[x]] IV
+[[ ]] V
+[[ ]] VI
 
 
 Herr Müller übt neben seiner Hauptbeschäftigung in Teilzeit und einem Verdienst von 1.400,00 € monatlich eine weitere Tätigkeit mit einem Verdienst von 650,00 € monatlich aus. Wie wird die Nebentätigkeit besteuert?  
 
-[[ ]] III oder IV
-[[x]] VI
 [[ ]] I
-[[ ]] IV
 [[ ]] II
+[[ ]] III
+[[ ]] IV
+[[ ]] V
+[[x]] VI
 
 
 
