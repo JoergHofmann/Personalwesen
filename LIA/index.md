@@ -6,7 +6,7 @@ title: Personalwesen
 subtitle: Grundlagen für die kaufmännische Ausbildung
 www_cover: job-interview.svg
 date: Dezember 2026
-version: a19a4a7
+version: 9ed4540
 
 icon: images/strichmaennchen.png
 date: Dezember 2026
@@ -194,6 +194,21 @@ Das [Einkommensteuergesetz](https://www.gesetze-im-internet.de/estg/index.html) 
 Die Lohnsteuer ist eine besondere Erhebungsform, bei der der Arbeitgeber die Lohnsteuer berechnet, vom Lohn/Gehalt einbehält und an das Finanzamt abführt. Zwar ist der Arbeitnehmer weiterhin der Steuerschuldner, jedoch haftet der Arbeitgeber dafür, dass die Lohnsteuer korrekt einbehalten und abgeführt wird. Am Jahresende werden alle Einkünfte zusammengezählt, daraus wird die zu zahlende Steuer bestimmt. Die einbehaltene Lohnsteuer wird als Vorauszahlung angerechnet. Ist die einbehaltener Lohnsteuer größer als die ermittelte Jahressteuer gibt es eine Erstattung.
 
 
+
+
+#### Ermitteln der Steuern
+
+Zunächst, es sind drei Steuern, die vom Bruttolohn einbehalten, nämlich
+
+* die Lohnsteuer (LSt),
+* die Kirchensteuer (KiSt) und
+* der Solidaritätszuschlag (SolZ).
+
+Kirchensteuer und Solidaritätszuschlag werden als Prozentsatz der Lohnsteuer berechnet.
+Der Solidaritätszuschlag beträgt 5,5% der Lohnsteuer, die Kirchensteuer beträgt in Bayern und Baden-Würtemberg, 8%, in allen anderen Bundesländer 9% der Lohnsteuer. Im Gegensatz zum Solidaritätszuschlug kann die Kirchensteuer im nächsten Jahr als Sonderausgabe abgesetzt werden.
+
+Die Höhe der Lohnsteuer hängt von der Lohnsterklasse ab.
+
 |
 |:-:|---------------------------------------------------------------------------------------------------------------------------|
 |I   | Arbeitnehmerinnen und Arbeitnehmer, die ledig sind, oder Verheiratete, die verwitwet oder geschieden sind|
@@ -202,6 +217,21 @@ Die Lohnsteuer ist eine besondere Erhebungsform, bei der der Arbeitgeber die Loh
 |IV  | verheiratete Arbeitnehmerinnen und Arbeitnehmer, wenn beide Eheleute Arbeitslohn beziehen |
 |V   | verheiratete Arbeitnehmerinnen und Arbeitnehmer, wenn die Ehegattin bzw. der Ehegatte ebenfalls Arbeitslohn bezieht und die Einstufung der Ehegattin oder des Ehegatten in die Steuerklasse III auf Antrag beider Eheleute erfolgt |
 |VI  | Arbeitnehmerinnen und Arbeitnehmer, die gleichzeitig Arbeitslohn von mehreren Arbeitgebern beziehen; Eintragung auf der zweiten oder jeder weiteren Steuerkarte. |
+
+
+Bis 2003 wurde die Lohnster nach Tabellen bestimmt, aus denen, je nach Einkommen, die Beträge für LSt, KiSt und SolZ abgelesen werden konnten. Seit 2004 gilt das sogenannte Formelverfahren, die Lohnsteuer wird jetzt ebenfalls mit der Formel der Einkommenssteuer berechnet. Weitere Informationen finden Sie "an der Quelle", auf der Seite des [Finanzministers](https://www.bmf-steuerrechner.de)
+
+Beispiel: Frau Sigourney W. arbeitet seit acht Jahren in unserer Firma als Sachbearbeiterin und bekommt ein monatliches Gehalt von 3650,00€. Sie ist ledig, katholisch und lebt mit ihrer achtjährigen Tochter in einer kleinen, aber feinen Dreizimmerwohnung in Aschaffenburg. Wie hoch ist die abzuführende Steuer?
+
+
+Nun benötigen wir die Lohnsteuertabellen. Die von mir verwendeten Tabellen können Sie [hier](#lohnsteuertabellen-2026) herunterladen.
+
+* Zuerst wird über das Brutto die richtige Zeile bestimmt.
+
+* Aus dieser Zeile können dann die gesuchten Werte entnommen werden.
+[ 9% ](https://www.imacc.de/Steuertabelle/Lohnsteuertabellen/2026/LoSt_2026_9_ohnePKV_Monat.pdf) [ 8% ](https://www.imacc.de/Steuertabelle/Lohnsteuertabellen/2026/LoSt_2026_8_ohnePKV_Monat.pdf)
+
+
 
 
 
@@ -1042,6 +1072,18 @@ Ziel, Güter oder Dienstleistungen zu produzieren. Produktion heißt, die dauerh
 [Arbeitsstättenverordnung](https://www.gesetze-im-internet.de/arbst_ttv_2004/BJNR217910004.html)
 
 [DSGVO](https://dsgvo-gesetz.de/)
+
+### Hilfsmittel
+
+
+#### Lohnsteuertabellen 2026
+<section>
+
+* [Mit 8% Kirchensteuer](https://www.imacc.de/Steuertabelle/Lohnsteuertabellen/2026/LoSt_2026_9_ohnePKV_Monat.pdf)
+
+* [Mit 9% Kirchensteuer](https://www.imacc.de/Steuertabelle/Lohnsteuertabellen/2026/LoSt_2026_8_ohnePKV_Monat.pdf)
+</section>
+
 
 
 ## Mein ceterum censeo
