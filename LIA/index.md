@@ -6,7 +6,7 @@ title: Personalwesen
 subtitle: Grundlagen für die kaufmännische Ausbildung
 www_cover: job-interview.svg
 date: Dezember 2026
-version: 9ed4540
+version: fb98df8
 
 icon: images/strichmaennchen.png
 date: Dezember 2026
@@ -14,6 +14,7 @@ link: css/jhoLia.css
 logo: images/strichmaennchen.png
 wilhelm1: https://de.wikipedia.org/wiki
 -->
+
 
 # @title
 <div style="text-align: center" >@subtitle</div>
@@ -26,6 +27,11 @@ wilhelm1: https://de.wikipedia.org/wiki
 Git: @version<br><br>
 Rechtsstand: 2026
 </div>
+
+## Unsere Firma
+
+![](images/muster-firma.svg)
+
 
 
 ## Aufgaben und Ziele des Personalwesens
@@ -226,7 +232,7 @@ Beispiel: Frau Sigourney W. arbeitet seit acht Jahren in unserer Firma als Sachb
 
 Nun benötigen wir die Lohnsteuertabellen. Die von mir verwendeten Tabellen können Sie [hier](#lohnsteuertabellen-2026) herunterladen.
 
-* Zuerst wird über das Brutto die richtige Zeile bestimmt.
+* Zuerst wird über das Brutto die richtige Zeile bestimmt. 
 
 * Aus dieser Zeile können dann die gesuchten Werte entnommen werden.
 [ 9% ](https://www.imacc.de/Steuertabelle/Lohnsteuertabellen/2026/LoSt_2026_9_ohnePKV_Monat.pdf) [ 8% ](https://www.imacc.de/Steuertabelle/Lohnsteuertabellen/2026/LoSt_2026_8_ohnePKV_Monat.pdf)
